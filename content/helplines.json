@@ -1,0 +1,82 @@
+{
+  "version": 1,
+  "directory_url": "https://findahelpline.com",
+  "countries": [
+    {
+      "code": "IN",
+      "name": { "en": "India", "hi": "भारत" },
+      "emergency": ["112"],
+      "lines": [
+        {
+          "id": "in-tele-manas",
+          "name": { "en": "Tele-MANAS", "hi": "टेली-मानस" },
+          "description": {
+            "en": "Free mental health support line run by the Government of India.",
+            "hi": "भारत सरकार की मुफ़्त मानसिक स्वास्थ्य सहायता लाइन।"
+          },
+          "phone": "14416",
+          "sms": null,
+          "source_url": "https://telemanas.mohfw.gov.in",
+          "last_verified": null
+        }
+      ]
+    },
+    {
+      "code": "US",
+      "name": { "en": "United States", "hi": "अमेरिका" },
+      "emergency": ["911"],
+      "lines": [
+        {
+          "id": "us-988",
+          "name": { "en": "988 Suicide & Crisis Lifeline", "hi": "988 संकट सहायता लाइन" },
+          "description": {
+            "en": "Call or text to talk with a trained crisis counsellor.",
+            "hi": "प्रशिक्षित सलाहकार से बात करने के लिए कॉल या मैसेज करें।"
+          },
+          "phone": "988",
+          "sms": "988",
+          "source_url": "https://988lifeline.org",
+          "last_verified": null
+        }
+      ]
+    },
+    {
+      "code": "GB",
+      "name": { "en": "United Kingdom", "hi": "यूनाइटेड किंगडम" },
+      "emergency": ["999", "112"],
+      "lines": [
+        {
+          "id": "gb-samaritans",
+          "name": { "en": "Samaritans", "hi": "समैरिटन्स" },
+          "description": {
+            "en": "Someone to listen, whatever you are going through.",
+            "hi": "आप जिस भी हाल से गुज़र रहे हों, कोई सुनने के लिए मौजूद है।"
+          },
+          "phone": "116123",
+          "sms": null,
+          "source_url": "https://www.samaritans.org",
+          "last_verified": null
+        }
+      ]
+    },
+    {
+      "code": "IE",
+      "name": { "en": "Ireland", "hi": "आयरलैंड" },
+      "emergency": ["112", "999"],
+      "lines": [
+        {
+          "id": "ie-samaritans",
+          "name": { "en": "Samaritans", "hi": "समैरिटन्स" },
+          "description": {
+            "en": "Someone to listen, whatever you are going through.",
+            "hi": "आप जिस भी हाल से गुज़र रहे हों, कोई सुनने के लिए मौजूद है।"
+          },
+          "phone": "116123",
+          "sms": null,
+          "source_url": "https://www.samaritans.org",
+          "last_verified": null
+        }
+      ]
+    }
+  ]
+}

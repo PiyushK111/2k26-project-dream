@@ -1,0 +1,114 @@
+[
+  {
+    "id": "attention-1", "path": "attention", "order": 1, "minutes": 2, "version": 1, "review_status": "draft", "reviewed_by": null,
+    "sources": [
+      { "title": "Lindström et al. (2021), A computational reward learning account of social media engagement, Nature Communications", "url": "https://doi.org/10.1038/s41467-020-19607-x" }
+    ],
+    "text": {
+      "en": {
+        "title": "How feeds hold your attention",
+        "what": ["You open an app for a minute and look up half an hour later. This happens to a great many people, and it does not mean you are weak.", "A feed has no last page. A newspaper ends and a TV episode ends, but a feed keeps loading. Without an ending, your mind gets no natural signal to stop."],
+        "why": ["Most posts are ordinary. Now and then one is funny, moving or about you. Because you cannot predict when the next good one will come, it is easy to keep checking.", "Researchers who studied more than a million posts found that people's posting followed patterns similar to learning from rewards: when likes came faster, people tended to post again sooner. That is a pattern across many people, not a verdict on you.", "Many of these products also earn money from time spent, so they are carefully designed to be easy to continue and a little harder to leave."],
+        "try": ["Before you open a feed today, say what you are opening it for: \"I want to see my cousin's photos.\" When you have done that one thing, close it. You are giving the feed the ending it does not have."],
+        "action": { "title": "Name my reason before opening a feed", "tiny": "Pause for one breath before opening a feed" }
+      },
+      "hi": {
+        "title": "फ़ीड आपका ध्यान कैसे पकड़ कर रखती है",
+        "what": ["आप एक मिनट के लिए ऐप खोलते हैं और आधे घंटे बाद नज़र उठती है। ऐसा बहुत से लोगों के साथ होता है, और इसका मतलब यह नहीं कि आप कमज़ोर हैं।", "फ़ीड का कोई आख़िरी पन्ना नहीं होता। अख़बार ख़त्म होता है, टीवी का एपिसोड ख़त्म होता है, पर फ़ीड चलती रहती है। अंत न होने पर मन को रुकने का इशारा नहीं मिलता।"],
+        "why": ["ज़्यादातर पोस्ट साधारण होती हैं। कभी-कभी कोई पोस्ट मज़ेदार, दिल छूने वाली या आपके बारे में होती है। अगली अच्छी पोस्ट कब आएगी, यह पता नहीं होता, इसलिए बार-बार देखना आसान हो जाता है।", "दस लाख से ज़्यादा पोस्ट पर हुए एक अध्ययन में दिखा कि लोगों का पोस्ट करना इनाम से सीखने जैसा था: लाइक जल्दी मिले तो लोग अक्सर जल्दी फिर पोस्ट करते थे। यह बहुत से लोगों का औसत रुझान है, आप पर कोई फ़ैसला नहीं।", "ऐसे कई ऐप आपके बिताए समय से कमाते हैं, इसलिए उन्हें ऐसा बनाया जाता है कि चलते रहना आसान हो और छोड़ना थोड़ा मुश्किल।"],
+        "try": ["आज फ़ीड खोलने से पहले बताएँ कि किसलिए खोल रहे हैं: \"मुझे अपने भाई की तस्वीरें देखनी हैं।\" वह एक काम हो जाए तो बंद कर दें। जो अंत फ़ीड में नहीं है, वह आप दे रहे हैं।"],
+        "action": { "title": "फ़ीड खोलने से पहले वजह बताना", "tiny": "फ़ीड खोलने से पहले एक साँस रुकना" }
+      }
+    }
+  },
+  {
+    "id": "attention-2", "path": "attention", "order": 2, "minutes": 2, "version": 1, "review_status": "draft", "reviewed_by": null,
+    "sources": [
+      { "title": "Wood & Neal (2007), A new look at habits and the habit-goal interface, Psychological Review", "url": "https://doi.org/10.1037/0033-295X.114.4.843" }
+    ],
+    "text": {
+      "en": {
+        "title": "Cues and habit loops",
+        "what": ["Often your hand reaches for the phone before you have decided anything. That is a habit: an action that starts by itself when something familiar sets it off.", "The thing that sets it off is called a cue. Common ones are waking up, waiting in a queue, sitting on the sofa, feeling bored, or feeling awkward."],
+        "why": ["When you repeat an action in the same situation, your mind links the two. After enough repeats, the situation alone can start the action, even when you no longer want it to.", "This is useful for brushing your teeth. It is less useful for scrolling. It also explains why \"I will just try harder\" often fades: the cue arrives before your intention does.", "The good news is that cues can be noticed, moved or removed. Changing what surrounds you is usually easier than fighting yourself."],
+        "try": ["For one day, do not try to change anything. Each time you find yourself on your phone without meaning to, ask: where am I, and what was I feeling just before? By evening you may see one or two cues that come up again and again."],
+        "action": { "title": "Notice three cues that send me to my phone", "tiny": "Notice one cue" }
+      },
+      "hi": {
+        "title": "इशारे और आदत का चक्र",
+        "what": ["अक्सर कुछ सोचने से पहले ही हाथ फ़ोन तक पहुँच जाता है। यही आदत है: कोई जानी-पहचानी चीज़ सामने आते ही काम अपने आप शुरू हो जाता है।", "जो चीज़ इसे शुरू करती है, उसे इशारा कहते हैं। जैसे सुबह जागना, लाइन में खड़े होना, सोफ़े पर बैठना, ऊब या झिझक महसूस होना।"],
+        "why": ["जब आप एक ही हालत में एक ही काम बार-बार करते हैं, तो मन दोनों को जोड़ देता है। फिर वह हालत अकेले ही काम शुरू करवा सकती है, चाहे आप न चाहें।", "दाँत साफ़ करने के लिए यह अच्छा है, स्क्रॉल करने के लिए उतना नहीं। इसीलिए \"मैं और कोशिश करूँगा/करूँगी\" अक्सर टिकता नहीं: इशारा आपके इरादे से पहले आ जाता है।", "अच्छी बात यह है कि इशारों को पहचाना, बदला या हटाया जा सकता है। ख़ुद से लड़ने की तुलना में आस-पास की चीज़ें बदलना अक्सर आसान होता है।"],
+        "try": ["एक दिन कुछ बदलने की कोशिश न करें। जब भी बिना चाहे फ़ोन हाथ में मिले, पूछें: मैं कहाँ हूँ, और ठीक पहले क्या महसूस हो रहा था? शाम तक एक-दो इशारे बार-बार दिख सकते हैं।"],
+        "action": { "title": "फ़ोन तक ले जाने वाले तीन इशारे पहचानना", "tiny": "एक इशारा पहचानना" }
+      }
+    }
+  },
+  {
+    "id": "attention-3", "path": "attention", "order": 3, "minutes": 2, "version": 1, "review_status": "draft", "reviewed_by": null,
+    "sources": [
+      { "title": "Ward et al. (2017), Brain Drain: The mere presence of one's own smartphone reduces available cognitive capacity", "url": "https://doi.org/10.1086/691462" },
+      { "title": "Wood & Neal (2007), A new look at habits and the habit-goal interface, Psychological Review", "url": "https://doi.org/10.1037/0033-295X.114.4.843" }
+    ],
+    "text": {
+      "en": {
+        "title": "Make one phone-free place",
+        "what": ["Deciding not to use your phone, again and again, is tiring. A phone-free place means you decide once, and the place does the remembering for you.", "It can be small: the dining table, the bed, the prayer corner, the bathroom, or the first ten minutes after you wake."],
+        "why": ["A phone within reach is a cue. If it is in another room, the habit has nothing to start it, and those few extra steps give your intention time to arrive.", "One well-known study found that people did slightly worse on thinking tasks when their own phone was on the desk, even face down, than when it was in another room. Later studies have been mixed, so treat this as a reason to experiment rather than a proven rule.", "What matters is what you notice in your own life."],
+        "try": ["Choose one place and one spot where the phone will rest instead, such as a shelf near the door. If you use the phone as an alarm, put it across the room. If you need to be reachable for family, leave the ringer on; you can hear it without holding it."],
+        "action": { "title": "Keep my phone out of one place today", "tiny": "Put my phone in another room for two minutes" }
+      },
+      "hi": {
+        "title": "एक जगह फ़ोन के बिना",
+        "what": ["बार-बार यह तय करना कि फ़ोन नहीं उठाना है, थका देता है। बिना फ़ोन वाली जगह का मतलब है कि आप एक बार तय करते हैं, और आगे वह जगह याद दिलाती है।", "जगह छोटी हो सकती है: खाने की मेज़, बिस्तर, कोई शांत कोना, या जागने के बाद के पहले दस मिनट।"],
+        "why": ["पास रखा फ़ोन एक इशारा है। अगर वह दूसरे कमरे में है, तो आदत शुरू होने की वजह नहीं मिलती, और उन कुछ क़दमों में आपके इरादे को पहुँचने का समय मिल जाता है।", "एक जाने-माने अध्ययन में लोगों ने सोचने वाले काम थोड़े कम अच्छे किए जब उनका फ़ोन मेज़ पर था, उल्टा रखा हो तब भी। बाद के अध्ययनों के नतीजे मिले-जुले रहे, इसलिए इसे पक्का नियम नहीं, आज़माने की वजह मानें।", "असल बात यह है कि आप अपनी ज़िंदगी में क्या फ़र्क़ देखते हैं।"],
+        "try": ["एक जगह चुनें, और वह कोना भी जहाँ फ़ोन रहेगा, जैसे दरवाज़े के पास की शेल्फ़। अलार्म के लिए फ़ोन चाहिए तो उसे कमरे के दूसरे कोने में रखें। परिवार के लिए उपलब्ध रहना हो तो घंटी चालू रखें; सुनने के लिए उसे हाथ में रखना ज़रूरी नहीं।"],
+        "action": { "title": "आज एक जगह फ़ोन न ले जाना", "tiny": "दो मिनट के लिए फ़ोन दूसरे कमरे में रखना" }
+      }
+    }
+  },
+  {
+    "id": "attention-4", "path": "attention", "order": 4, "minutes": 2, "version": 1, "review_status": "draft", "reviewed_by": null,
+    "sources": [
+      { "title": "Gollwitzer & Sheeran (2006), Implementation intentions and goal achievement: a meta-analysis", "url": "https://doi.org/10.1016/S0065-2601(06)38002-1" }
+    ],
+    "text": {
+      "en": {
+        "title": "Replace, do not only remove",
+        "what": ["If you take scrolling away and put nothing in its place, you are left with a gap. In that gap, boredom or loneliness can feel louder, and the phone looks very inviting.", "So it helps to ask what the scrolling was doing for you. Rest? Company? Escape from a hard feeling? Something to do with your hands?"],
+        "why": ["The need underneath is real. When another activity meets it, even partly, there is less pulling you back.", "It also helps to decide in advance. Across many studies, people who made a plan in the form \"If this happens, then I will do that\" were more likely to follow through than people who only had a goal. The plan ties your new action to the moment you will need it."],
+        "try": ["Finish this sentence: \"If I want to scroll after dinner, then I will...\" Choose something that is easy and close by: step onto the balcony, call someone, stretch, wash two dishes, draw, or play one song and only listen.", "It does not have to be useful. It only has to be something you would be glad to have done."],
+        "action": { "title": "Use my \"if I want to scroll, then I will\" plan once", "tiny": "Write down one thing I could do instead" }
+      },
+      "hi": {
+        "title": "सिर्फ़ हटाएँ नहीं, बदलें",
+        "what": ["अगर आप स्क्रॉल करना हटा दें और उसकी जगह कुछ न रखें, तो एक ख़ालीपन रह जाता है। उस ख़ालीपन में ऊब या अकेलापन ज़्यादा महसूस हो सकता है, और फ़ोन बहुत लुभाता है।", "इसलिए पूछना अच्छा है कि स्क्रॉल करना आपको क्या दे रहा था। आराम? साथ? किसी मुश्किल एहसास से दूरी? या बस हाथों के लिए कोई काम?"],
+        "why": ["नीचे छिपी ज़रूरत असली है। जब कोई और काम उसे थोड़ा भी पूरा करता है, तो वापस खींचने वाली चीज़ कम हो जाती है।", "पहले से तय करना भी मदद करता है। कई अध्ययनों में, जिन लोगों ने \"अगर ऐसा हुआ, तो मैं यह करूँगा/करूँगी\" जैसी योजना बनाई, वे सिर्फ़ लक्ष्य रखने वालों से ज़्यादा टिके रहे। योजना नए काम को उसी पल से जोड़ देती है जब उसकी ज़रूरत होगी।"],
+        "try": ["यह वाक्य पूरा करें: \"अगर खाने के बाद स्क्रॉल करने का मन हुआ, तो मैं...\" कुछ आसान और पास का चुनें: बालकनी में जाना, किसी को फ़ोन करना, शरीर खींचना, दो बर्तन धोना, चित्र बनाना, या एक गाना लगाकर सिर्फ़ सुनना।", "यह काम का हो, ज़रूरी नहीं। बस ऐसा हो जिसे करके आपको अच्छा लगे।"],
+        "action": { "title": "\"अगर स्क्रॉल का मन हो, तो...\" वाली योजना एक बार आज़माना", "tiny": "स्क्रॉल की जगह करने लायक एक चीज़ लिखना" }
+      }
+    }
+  },
+  {
+    "id": "attention-5", "path": "attention", "order": 5, "minutes": 2, "version": 1, "review_status": "draft", "reviewed_by": null,
+    "sources": [
+      { "title": "Hunt et al. (2018), No more FOMO: Limiting social media decreases loneliness and depression", "url": "https://doi.org/10.1521/jscp.2018.37.10.751" },
+      { "title": "Lally et al. (2010), How are habits formed: Modelling habit formation in the real world", "url": "https://doi.org/10.1002/ejsp.674" }
+    ],
+    "text": {
+      "en": {
+        "title": "Choose your own amount",
+        "what": ["The aim is not to hate your phone. It holds your family, your maps, your music. The aim is that you choose how much, and for what.", "For some people that means none of one app. For others it means twenty minutes in the evening. There is no correct number."],
+        "why": ["In one study, university students who limited three social apps to about ten minutes each per day for three weeks reported less loneliness and low mood than students who used them as usual. It was a small study of one group of people, so it is a hint, not a promise.", "New habits also take longer than most people expect. In another study it took about two months on average for a daily action to feel automatic, with wide differences between people. Missing one day did not undo the progress."],
+        "try": ["Choose one app and one amount that feels kind and possible. Choose when, too: \"twenty minutes after dinner\" is easier to keep than \"less\". At the end of the week, ask what you gained, and adjust. If a day goes differently, simply begin again at the next one."],
+        "action": { "title": "Keep to my chosen amount for one app", "tiny": "Choose the app and the amount" }
+      },
+      "hi": {
+        "title": "अपनी मात्रा ख़ुद चुनें",
+        "what": ["मक़सद फ़ोन से नफ़रत करना नहीं है। उसमें आपका परिवार है, रास्ते हैं, संगीत है। मक़सद यह है कि कितना और किसलिए, यह आप चुनें।", "किसी के लिए इसका मतलब है कोई एक ऐप बिल्कुल नहीं। किसी के लिए शाम को बीस मिनट। कोई एक सही संख्या नहीं है।"],
+        "why": ["एक अध्ययन में कॉलेज के जिन छात्रों ने तीन हफ़्ते तक तीन सोशल ऐप को रोज़ क़रीब दस-दस मिनट तक सीमित रखा, उन्होंने बाकी छात्रों से कम अकेलापन और कम उदासी बताई। यह एक ही तरह के लोगों पर हुआ छोटा अध्ययन था, इसलिए यह इशारा है, वादा नहीं।", "नई आदतों में लोगों की उम्मीद से ज़्यादा समय लगता है। एक और अध्ययन में रोज़ का काम अपने आप होने में औसतन क़रीब दो महीने लगे, और लोगों में बहुत फ़र्क़ था। एक दिन छूटने से प्रगति नहीं मिटी।"],
+        "try": ["एक ऐप और एक मात्रा चुनें जो नरम और मुमकिन लगे। समय भी चुनें: \"खाने के बाद बीस मिनट\" निभाना \"कम करूँगा/करूँगी\" से आसान है। हफ़्ते के अंत में देखें कि आपको क्या मिला, और बदलाव करें। कोई दिन अलग जाए, तो अगले दिन फिर से शुरू करें।"],
+        "action": { "title": "एक ऐप के लिए अपनी चुनी मात्रा पर रहना", "tiny": "ऐप और मात्रा चुनना" }
+      }
+    }
+  }
+]

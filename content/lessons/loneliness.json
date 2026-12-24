@@ -1,0 +1,115 @@
+[
+  {
+    "id": "loneliness-1", "path": "loneliness", "order": 1, "minutes": 2, "version": 1, "review_status": "draft", "reviewed_by": null,
+    "sources": [
+      { "title": "NHS Every Mind Matters: Loneliness", "url": "https://www.nhs.uk/every-mind-matters/lifes-challenges/loneliness/" },
+      { "title": "WHO Commission on Social Connection", "url": "https://www.who.int/groups/commission-on-social-connection" }
+    ],
+    "text": {
+      "en": {
+        "title": "Lonely is not the same as alone",
+        "what": ["Being alone is a fact: no one else is here. Loneliness is a feeling: the connection I have is not the connection I need.", "So you can be happily alone on a quiet morning, and painfully lonely at a crowded wedding or in a marriage. Neither one is strange."],
+        "why": ["People differ in how much company they need, and in what kind. You might have plenty of colleagues but nobody who knows how you really are. Or one close friend, but no group where you belong.", "Loneliness often follows a change: a move, a loss, a new baby, a job ending, growing apart. It is common in every age group and in every part of the world. It says something about what you need, not about what you are worth."],
+        "try": ["Ask yourself which kind of connection is missing just now. Someone to talk to deeply? People to laugh with? A place where you are expected each week? Someone who needs you?", "Naming it makes the next step smaller. \"I need friends\" is huge. \"I miss laughing with someone\" suggests a person, or a place, to start with."],
+        "action": { "title": "Write down which kind of connection I miss", "tiny": "Finish the sentence: \"I miss...\"" }
+      },
+      "hi": {
+        "title": "अकेला होना और अकेलापन एक नहीं हैं",
+        "what": ["अकेला होना एक तथ्य है: यहाँ कोई और नहीं है। अकेलापन एक एहसास है: जो जुड़ाव मेरे पास है, वह वैसा नहीं जैसा मुझे चाहिए।", "इसलिए आप शांत सुबह में अकेले ख़ुश हो सकते हैं, और भरी शादी में या अपने ही रिश्ते में बहुत अकेले। दोनों में कुछ भी अजीब नहीं है।"],
+        "why": ["हर किसी को अलग मात्रा में और अलग तरह का साथ चाहिए। हो सकता है आपके बहुत से सहकर्मी हों, पर कोई न जानता हो कि आप सच में कैसे हैं। या एक क़रीबी दोस्त हो, पर कोई समूह न हो जो अपना लगे।", "अकेलापन अक्सर किसी बदलाव के बाद आता है: नया शहर, किसी को खोना, बच्चे का जन्म, नौकरी छूटना, दूरियाँ बढ़ना। यह हर उम्र में और दुनिया के हर हिस्से में आम है। यह बताता है कि आपको क्या चाहिए, यह नहीं कि आपकी क़ीमत क्या है।"],
+        "try": ["ख़ुद से पूछें कि अभी किस तरह के जुड़ाव की कमी है। दिल की बात कहने वाला कोई? साथ हँसने वाले लोग? ऐसी जगह जहाँ हर हफ़्ते आपका इंतज़ार हो? कोई जिसे आपकी ज़रूरत हो?", "नाम देने से अगला क़दम छोटा हो जाता है। \"मुझे दोस्त चाहिए\" बहुत बड़ा है। \"मुझे किसी के साथ हँसना याद आता है\" से शुरुआत करने के लिए कोई व्यक्ति या जगह सूझती है।"],
+        "action": { "title": "लिखना कि मुझे किस तरह के जुड़ाव की कमी है", "tiny": "यह वाक्य पूरा करना: \"मुझे ... याद आता है\"" }
+      }
+    }
+  },
+  {
+    "id": "loneliness-2", "path": "loneliness", "order": 2, "minutes": 2, "version": 1, "review_status": "draft", "reviewed_by": null,
+    "sources": [
+      { "title": "Cacioppo & Hawkley (2009), Perceived social isolation and cognition, Trends in Cognitive Sciences", "url": "https://doi.org/10.1016/j.tics.2009.06.005" }
+    ],
+    "text": {
+      "en": {
+        "title": "Why we withdraw",
+        "what": ["When you feel lonely, you might expect to run towards people. Often the opposite happens. You leave messages unanswered, turn down plans, and tell yourself nobody would mind.", "Then the quiet grows, and reaching out feels harder than before."],
+        "why": ["Researchers describe loneliness as something like an alarm. It makes the mind watch for signs of rejection. That may protect you from being hurt, but it also means a short reply looks cold and a busy friend looks uninterested.", "If we believe we are unwelcome, we pull back. Others may read that as wanting space, and they step back too. Nobody meant harm, yet the distance grows. It is a loop, not a flaw in you.", "A loop can be interrupted at any point, and it does not take a big gesture."],
+        "try": ["Think of one recent moment when you felt ignored or unwanted. Write the first explanation that came to mind. Then write two other explanations that could also be true: they were tired, they forgot, they thought you were busy.", "You do not have to believe the kinder ones. Just let them sit beside the first."],
+        "action": { "title": "Write two other explanations for one hurtful moment", "tiny": "Think of one other explanation" }
+      },
+      "hi": {
+        "title": "हम पीछे क्यों हटते हैं",
+        "what": ["अकेलापन हो तो लगता है कि इंसान लोगों की तरफ़ भागेगा। अक्सर उल्टा होता है। मैसेज का जवाब नहीं देते, मिलने से मना कर देते हैं, और सोचते हैं कि किसी को फ़र्क़ नहीं पड़ेगा।", "फिर ख़ामोशी बढ़ती है, और पहल करना पहले से भी मुश्किल लगता है।"],
+        "why": ["शोधकर्ता अकेलेपन को एक तरह का अलार्म बताते हैं। इससे मन ठुकराए जाने के इशारे ढूँढने लगता है। यह चोट से बचा सकता है, पर इससे छोटा जवाब रूखा लगता है और व्यस्त दोस्त बेपरवाह।", "जब लगता है कि हम पसंद नहीं किए जाते, तो हम पीछे हटते हैं। दूसरे समझते हैं कि हमें अकेले रहना है, और वे भी हट जाते हैं। किसी का इरादा बुरा नहीं था, फिर भी दूरी बढ़ जाती है। यह एक चक्र है, आपकी कमी नहीं।", "चक्र को कहीं से भी तोड़ा जा सकता है, और इसके लिए कोई बड़ा काम ज़रूरी नहीं।"],
+        "try": ["हाल का कोई पल सोचें जब आपको अनदेखा या अनचाहा महसूस हुआ। मन में जो पहली वजह आई, उसे लिखें। फिर दो और वजहें लिखें जो सच हो सकती हैं: वे थके थे, भूल गए, या उन्हें लगा आप व्यस्त हैं।", "नरम वजहों पर यक़ीन करना ज़रूरी नहीं। बस उन्हें पहली वजह के पास रहने दें।"],
+        "action": { "title": "चोट देने वाले एक पल की दो और वजहें लिखना", "tiny": "एक और वजह सोचना" }
+      }
+    }
+  },
+  {
+    "id": "loneliness-3", "path": "loneliness", "order": 3, "minutes": 2, "version": 1, "review_status": "draft", "reviewed_by": null,
+    "sources": [
+      { "title": "Epley & Schroeder (2014), Mistakenly seeking solitude, Journal of Experimental Psychology: General", "url": "https://doi.org/10.1037/a0037323" },
+      { "title": "NHS Every Mind Matters: Loneliness", "url": "https://www.nhs.uk/every-mind-matters/lifes-challenges/loneliness/" }
+    ],
+    "text": {
+      "en": {
+        "title": "Small ways to reach out",
+        "what": ["Connection does not begin with a best friend. It often begins with very small contact: a nod to a neighbour, a thank-you to a driver, two sentences with the person at the shop.", "These moments do not fix loneliness by themselves. They remind you that you are part of a world with other people in it, and they make the next step less steep."],
+        "why": ["In experiments on trains and buses in Chicago, commuters expected that talking to a stranger would make their journey worse. Those who were asked to do it reported a more pleasant journey than those who sat in silence.", "We seem to misjudge how willing others are to talk, so everyone waits for someone else to begin. Customs differ from place to place, and your safety comes first. Choose people and settings that feel safe to you."],
+        "try": ["Pick one tiny contact for today. Greet someone by name. Ask the shopkeeper how the day is going. Send a friend a photo of something that made you think of them, with no question attached, so they need not reply.", "Whatever comes back, you did the brave part."],
+        "action": { "title": "Make one small contact with someone today", "tiny": "Smile or nod at one person" }
+      },
+      "hi": {
+        "title": "पहल करने के छोटे तरीक़े",
+        "what": ["जुड़ाव की शुरुआत पक्के दोस्त से नहीं होती। वह अक्सर बहुत छोटी चीज़ से होती है: पड़ोसी को सिर हिलाकर नमस्ते, ड्राइवर को धन्यवाद, दुकानदार से दो बातें।", "ये पल अकेले ही अकेलापन दूर नहीं करते। वे याद दिलाते हैं कि आप ऐसी दुनिया का हिस्सा हैं जिसमें और लोग भी हैं, और अगला क़दम थोड़ा आसान कर देते हैं।"],
+        "why": ["शिकागो की ट्रेनों और बसों में हुए प्रयोगों में लोगों को लगता था कि अजनबी से बात करने पर सफ़र ख़राब हो जाएगा। जिन्हें बात करने को कहा गया, उन्होंने चुप बैठे लोगों से ज़्यादा अच्छा सफ़र बताया।", "हम अक्सर ग़लत अंदाज़ा लगाते हैं कि दूसरे बात करना चाहते हैं या नहीं, इसलिए सब किसी और की पहल का इंतज़ार करते हैं। हर जगह के तौर-तरीक़े अलग हैं और आपकी सुरक्षा सबसे पहले है। वही लोग और जगह चुनें जो आपको सुरक्षित लगें।"],
+        "try": ["आज के लिए एक बहुत छोटा संपर्क चुनें। किसी को नाम लेकर नमस्ते कहें। दुकानदार से पूछें कि दिन कैसा है। किसी दोस्त को ऐसी चीज़ की तस्वीर भेजें जिससे उनकी याद आई, बिना सवाल के, ताकि जवाब देना ज़रूरी न हो।", "जवाब जो भी आए, हिम्मत वाला हिस्सा आपने कर लिया।"],
+        "action": { "title": "आज किसी से एक छोटा संपर्क करना", "tiny": "किसी एक को देखकर मुस्कुराना या सिर हिलाना" }
+      }
+    }
+  },
+  {
+    "id": "loneliness-4", "path": "loneliness", "order": 4, "minutes": 2, "version": 1, "review_status": "draft", "reviewed_by": null,
+    "sources": [
+      { "title": "Liu et al. (2023), The surprise of reaching out: Appreciated more than we think", "url": "https://doi.org/10.1037/pspi0000402" }
+    ],
+    "text": {
+      "en": {
+        "title": "Rebuilding old ties",
+        "what": ["Somewhere there is probably a person you once laughed with and have not spoken to in years. A school friend, a cousin, an old colleague. You think of them and then think: it has been too long. It would be odd.", "Most friendships do not end in a quarrel. They fade, because life got busy on both sides."],
+        "why": ["In a series of studies, people were asked how much someone would appreciate an unexpected message or small gift. Again and again they guessed too low. The people who received it appreciated it more than the senders expected, partly because it was a surprise.", "Old ties also have a head start. You already share stories, so you do not have to begin from nothing.", "Some ties are better left alone. If a person hurt or frightened you, you owe them nothing. Choose someone who felt safe."],
+        "try": ["Write a message with three short parts: a memory, a kind wish, and no pressure. \"I walked past our old tea stall and thought of you. I hope you are well. No need to reply, I just wanted to say hello.\"", "Send it, or keep it as a draft until you are ready."],
+        "action": { "title": "Send one message to someone from my past", "tiny": "Write the message and leave it as a draft" }
+      },
+      "hi": {
+        "title": "पुराने रिश्ते फिर से जोड़ना",
+        "what": ["शायद कहीं कोई है जिसके साथ आप कभी ख़ूब हँसे थे और जिससे सालों से बात नहीं हुई। स्कूल का दोस्त, कोई रिश्तेदार, पुराना सहकर्मी। उनकी याद आती है, फिर मन कहता है: बहुत देर हो गई, अजीब लगेगा।", "ज़्यादातर दोस्तियाँ झगड़े से नहीं टूटतीं। वे धीरे-धीरे धुँधली हो जाती हैं, क्योंकि दोनों तरफ़ ज़िंदगी व्यस्त हो गई।"],
+        "why": ["कई अध्ययनों में लोगों से पूछा गया कि अचानक भेजा गया मैसेज या छोटा तोहफ़ा सामने वाले को कितना अच्छा लगेगा। बार-बार उनका अंदाज़ा कम निकला। पाने वालों को उम्मीद से ज़्यादा अच्छा लगा, कुछ हद तक इसलिए कि वह अचानक आया।", "पुराने रिश्तों को शुरू से शुरू नहीं करना पड़ता। आपके पास पहले से साझा यादें हैं।", "कुछ रिश्तों को वैसे ही छोड़ देना बेहतर है। जिसने आपको चोट पहुँचाई या डराया, उसके लिए आप पर कोई ज़िम्मेदारी नहीं। ऐसा व्यक्ति चुनें जिसके साथ आप सुरक्षित महसूस करते थे।"],
+        "try": ["तीन छोटे हिस्सों वाला मैसेज लिखें: एक याद, एक अच्छी दुआ, और कोई दबाव नहीं। \"आज अपनी पुरानी चाय की दुकान के पास से निकला तो तुम्हारी याद आई। उम्मीद है तुम ठीक हो। जवाब देना ज़रूरी नहीं, बस हाल पूछना था।\"", "इसे भेज दें, या तैयार होने तक ड्राफ़्ट में रखें।"],
+        "action": { "title": "पुराने किसी परिचित को एक मैसेज भेजना", "tiny": "मैसेज लिखकर ड्राफ़्ट में छोड़ना" }
+      }
+    }
+  },
+  {
+    "id": "loneliness-5", "path": "loneliness", "order": 5, "minutes": 2, "version": 1, "review_status": "draft", "reviewed_by": null,
+    "sources": [
+      { "title": "NHS Every Mind Matters: Loneliness", "url": "https://www.nhs.uk/every-mind-matters/lifes-challenges/loneliness/" },
+      { "title": "WHO Commission on Social Connection", "url": "https://www.who.int/groups/commission-on-social-connection" }
+    ],
+    "text": {
+      "en": {
+        "title": "A place where you are expected",
+        "what": ["Think about how you made friends as a child. Probably you did not plan it. You saw the same faces day after day, and slowly they became your people.", "Adult life offers fewer of those places, so we often have to choose one on purpose."],
+        "why": ["Being around the same people regularly makes it easier for familiarity to grow. Doing something side by side helps too, because the activity carries the conversation when words run out.", "That is why one-off events can feel disappointing. You meet twenty strangers and go home alone. A small weekly group gives a friendship time to form. The first two or three visits may feel awkward. That is normal and not a sign that you do not belong."],
+        "try": ["Look for one thing near you that repeats: a walking group, a class, a library hour, a choir, a sports ground, a place of volunteering, a community kitchen. Online groups can count too, especially if going out is hard for you.", "For now, only find out when it meets. Going is a separate step, for another day.", "If loneliness feels too heavy to carry, the Help button is always at the top of the main screens."],
+        "action": { "title": "Find one group or place that meets every week", "tiny": "Think of one activity I would enjoy beside others" }
+      },
+      "hi": {
+        "title": "ऐसी जगह जहाँ आपका इंतज़ार हो",
+        "what": ["सोचिए कि बचपन में दोस्त कैसे बने थे। शायद आपने कोई योजना नहीं बनाई थी। रोज़ वही चेहरे दिखते थे, और धीरे-धीरे वे अपने बन गए।", "बड़े होने पर ऐसी जगहें कम मिलती हैं, इसलिए अक्सर हमें सोच-समझकर एक जगह चुननी पड़ती है।"],
+        "why": ["बार-बार उन्हीं लोगों के बीच रहने से जान-पहचान बढ़ना आसान हो जाता है। साथ-साथ कोई काम करना भी मदद करता है, क्योंकि जब बातें ख़त्म हो जाएँ तो काम साथ बनाए रखता है।", "इसीलिए एक बार के कार्यक्रम निराश कर सकते हैं। आप बीस अजनबियों से मिलते हैं और अकेले घर लौटते हैं। हर हफ़्ते मिलने वाला छोटा समूह दोस्ती को समय देता है। पहली दो-तीन बार झिझक हो सकती है। यह सामान्य है, इसका मतलब यह नहीं कि आप वहाँ के नहीं हैं।"],
+        "try": ["अपने आस-पास ऐसी एक चीज़ खोजें जो बार-बार होती हो: टहलने वालों का समूह, कोई क्लास, पुस्तकालय, गाने का समूह, खेल का मैदान, सेवा का काम, सामुदायिक रसोई। बाहर जाना मुश्किल हो तो ऑनलाइन समूह भी ठीक हैं।", "अभी सिर्फ़ यह पता करें कि वे कब मिलते हैं। जाना अलग क़दम है, किसी और दिन के लिए।", "अगर अकेलापन बहुत भारी लगे, तो मुख्य स्क्रीनों पर ऊपर मदद का बटन हमेशा है।"],
+        "action": { "title": "हर हफ़्ते मिलने वाला एक समूह या जगह खोजना", "tiny": "ऐसा एक काम सोचना जो औरों के साथ अच्छा लगे" }
+      }
+    }
+  }
+]

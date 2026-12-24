@@ -1,0 +1,8 @@
+{
+  "about": "Sign-offs that only people can give. scripts/release-check.mjs reads this file. Fill in a name and a date (YYYY-MM-DD). For the Hindi review, also copy the text_hash that the script prints, so that later edits ask for a new review.",
+  "hindi": { "reviewed_by": null, "date": null, "text_hash": null },
+  "legal_and_privacy": { "reviewed_by": null, "date": null },
+  "app_name_and_id": { "decided_by": null, "date": null },
+  "device_test": { "tested_by": null, "date": null, "database_encrypted": false },
+  "circles": { "moderation_lead": null, "date": null, "live_model_tested": false }
+}

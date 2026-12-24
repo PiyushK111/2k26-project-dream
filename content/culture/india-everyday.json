@@ -1,0 +1,368 @@
+{
+  "id": "india-everyday",
+  "order": 1,
+  "version": 1,
+  "review_status": "draft",
+  "reviewed_by": null,
+  "contains_faith": false,
+  "title": {
+    "en": "Everyday India",
+    "hi": "रोज़मर्रा का भारत"
+  },
+  "about": {
+    "en": "Tales, sayings, kitchens and crafts from different regions.",
+    "hi": "अलग-अलग इलाक़ों की कहानियाँ, कहावतें, रसोई और हस्तकला।"
+  },
+  "items": [
+    {
+      "id": "mongoose",
+      "kind": "story",
+      "title": {
+        "en": "The mongoose who was not heard",
+        "hi": "नेवला जिसकी बात नहीं सुनी गई"
+      },
+      "body": {
+        "en": [
+          "A family kept a mongoose, and it loved their baby. One day the parents went out and left the two alone. A snake crept towards the cradle. The mongoose fought it and won.",
+          "It ran to the door to greet the mother, with blood on its mouth. She thought the worst and struck it down. Then she went inside and found the child asleep, and the dead snake beside it.",
+          "People have told this tale for centuries, in many lands. It asks us to look inside before we act on our first fear."
+        ],
+        "hi": [
+          "एक परिवार ने नेवला पाल रखा था, और उसे उनके बच्चे से बहुत लगाव था। एक दिन माता-पिता बाहर गए और दोनों को अकेला छोड़ गए। एक साँप पालने की ओर रेंगा। नेवला उससे लड़ा और जीत गया।",
+          "वह माँ से मिलने दरवाज़े पर दौड़ा, मुँह पर ख़ून लगा था। माँ ने सबसे बुरा सोच लिया और उसे मार डाला। फिर अंदर गई तो देखा, बच्चा सो रहा है और पास में साँप मरा पड़ा है।",
+          "लोग सदियों से कई देशों में यह कहानी सुनाते आए हैं। यह कहती है कि पहले डर पर कुछ करने से पहले अंदर झाँक लें।"
+        ]
+      },
+      "source": {
+        "title": "Wikipedia: The Brahmin and the Mongoose",
+        "url": "https://en.wikipedia.org/wiki/The_Brahmin_and_the_Mongoose"
+      }
+    },
+    {
+      "id": "drop",
+      "kind": "proverb",
+      "title": {
+        "en": "Drop by drop, the pot fills",
+        "hi": "बूँद-बूँद से घड़ा भरता है"
+      },
+      "body": {
+        "en": [
+          "A Hindi saying: boond boond se ghada bharta hai. A small step looks like nothing on its own. A pot has never been filled any other way."
+        ],
+        "hi": [
+          "छोटा क़दम अकेले कुछ नहीं लगता। पर घड़ा आज तक किसी और तरह से नहीं भरा।"
+        ]
+      },
+      "source": null
+    },
+    {
+      "id": "khichdi",
+      "kind": "food",
+      "title": {
+        "en": "Khichdi",
+        "hi": "खिचड़ी"
+      },
+      "body": {
+        "en": [
+          "Rice and lentils cooked soft in one pot. Every region has its own: with vegetables, with millet, with ghee, plain for a tired stomach. In many homes it is one of the first solid foods a baby eats.",
+          "It is also the meal people make when nobody has the strength to cook."
+        ],
+        "hi": [
+          "एक ही बर्तन में नरम पके चावल और दाल। हर इलाक़े की अपनी खिचड़ी है: सब्ज़ी वाली, बाजरे की, घी वाली, या थके पेट के लिए सादी। कई घरों में यह बच्चे के पहले ठोस खानों में से एक होती है।",
+          "और यही वह खाना है जो तब बनता है जब किसी में पकाने की ताक़त न हो।"
+        ]
+      },
+      "source": {
+        "title": "Wikipedia: Khichdi",
+        "url": "https://en.wikipedia.org/wiki/Khichdi_(dish)"
+      }
+    },
+    {
+      "id": "idli",
+      "kind": "food",
+      "title": {
+        "en": "Idli",
+        "hi": "इडली"
+      },
+      "body": {
+        "en": [
+          "Soft steamed cakes from South India, made from a batter of rice and black lentils that is left to ferment. You cannot hurry the batter. You mix it, cover it, and go to bed."
+        ],
+        "hi": [
+          "दक्षिण भारत की नरम, भाप में पकी इडली चावल और उड़द दाल के घोल से बनती है, जिसे ख़मीर उठने के लिए छोड़ा जाता है। घोल को जल्दी नहीं करा सकते। मिलाएँ, ढकें, और सो जाएँ।"
+        ]
+      },
+      "source": {
+        "title": "Wikipedia: Idli",
+        "url": "https://en.wikipedia.org/wiki/Idli"
+      }
+    },
+    {
+      "id": "kantha",
+      "kind": "craft",
+      "title": {
+        "en": "Kantha: old cloth, new life",
+        "hi": "कांथा: पुराना कपड़ा, नया जीवन"
+      },
+      "body": {
+        "en": [
+          "In Bengal and Odisha, old saris are laid one on another and stitched together by hand into something warm. Worn cloth is not thrown away. It becomes a layer."
+        ],
+        "hi": [
+          "बंगाल और ओडिशा में पुरानी साड़ियाँ एक के ऊपर एक रखकर हाथ से सिली जाती हैं और कुछ गरम बन जाता है। घिसा कपड़ा फेंका नहीं जाता। वह एक परत बन जाता है।"
+        ]
+      },
+      "source": {
+        "title": "Wikipedia: Kantha",
+        "url": "https://en.wikipedia.org/wiki/Kantha"
+      }
+    },
+    {
+      "id": "warli",
+      "kind": "craft",
+      "title": {
+        "en": "Warli painting",
+        "hi": "वारली चित्र"
+      },
+      "body": {
+        "en": [
+          "The Warli people of Maharashtra paint on mud walls with a white made from rice paste and water. With a few circles, triangles and lines they show farming, animals and daily life."
+        ],
+        "hi": [
+          "महाराष्ट्र के वारली लोग मिट्टी की दीवारों पर चावल के पेस्ट और पानी से बने सफ़ेद रंग से चित्र बनाते हैं। कुछ गोलों, त्रिकोणों और रेखाओं से वे खेती, जानवर और रोज़ का जीवन दिखाते हैं।"
+        ]
+      },
+      "source": {
+        "title": "Wikipedia: Warli painting",
+        "url": "https://en.wikipedia.org/wiki/Warli_painting"
+      }
+    },
+    {
+      "id": "thathera",
+      "kind": "craft",
+      "title": {
+        "en": "The metal workers of Jandiala Guru",
+        "hi": "जंडियाला गुरु के ठठेरे"
+      },
+      "body": {
+        "en": [
+          "In this town in Punjab, craftspeople called Thatheras heat plates of brass and copper and hammer them into bowls and huge cooking pots. They finish them with sand and tamarind juice. UNESCO listed the craft in 2014."
+        ],
+        "hi": [
+          "पंजाब के इस क़स्बे में ठठेरे पीतल और ताँबे की चादरें गरम करके हथौड़े से कटोरे और बड़े-बड़े पतीले बनाते हैं। आख़िर में उन्हें रेत और इमली के रस से चमकाते हैं। यूनेस्को ने 2014 में इस कला को अपनी सूची में जोड़ा।"
+        ]
+      },
+      "source": {
+        "title": "UNESCO Intangible Cultural Heritage: Thatheras of Jandiala Guru",
+        "url": "https://ich.unesco.org/en/RL/traditional-brass-and-copper-craft-of-utensil-making-among-the-thatheras-of-jandiala-guru-punjab-india-00845"
+      }
+    },
+    {
+      "id": "baul",
+      "kind": "music",
+      "title": {
+        "en": "Songs of the Bauls",
+        "hi": "बाउल गीत"
+      },
+      "body": {
+        "en": [
+          "The Bauls are wandering singers of rural Bengal, in India and Bangladesh. They sing with simple instruments, among them the one-stringed ektara. Their songs influenced the poet Rabindranath Tagore."
+        ],
+        "hi": [
+          "बाउल भारत और बांग्लादेश के ग्रामीण बंगाल के घुमक्कड़ गायक हैं। वे सादे साज़ों के साथ गाते हैं, जिनमें एक तार वाला एकतारा भी है। उनके गीतों का कवि रवींद्रनाथ ठाकुर पर असर पड़ा।"
+        ]
+      },
+      "source": {
+        "title": "UNESCO Intangible Cultural Heritage: Baul songs",
+        "url": "https://ich.unesco.org/en/RL/baul-songs-00107"
+      }
+    },
+    {
+      "id": "jugaad",
+      "kind": "word",
+      "title": {
+        "en": "Jugaad",
+        "hi": "जुगाड़"
+      },
+      "body": {
+        "en": [
+          "A Hindi word for making do in a clever way with what you have. A string where a hinge broke. A lid as a plate. It is a good word for hard days: what can I manage with what is here?"
+        ],
+        "hi": [
+          "जो पास है उसी से चतुराई से काम चला लेना। टूटे कब्ज़े की जगह एक डोरी। थाली की जगह ढक्कन। मुश्किल दिनों के लिए यह अच्छा शब्द है: जो यहाँ है, उससे मैं क्या कर सकता/सकती हूँ?"
+        ]
+      },
+      "source": {
+        "title": "Wikipedia: Jugaad",
+        "url": "https://en.wikipedia.org/wiki/Jugaad"
+      }
+    }
+  ],
+  "activities": [
+    {
+      "id": "elder-story",
+      "title": {
+        "en": "Call an elder and ask for a story",
+        "hi": "किसी बुज़ुर्ग को फ़ोन करके एक कहानी सुनना"
+      }
+    },
+    {
+      "id": "family-recipe",
+      "title": {
+        "en": "Cook a family recipe",
+        "hi": "घर की कोई पुरानी चीज़ पकाना"
+      }
+    },
+    {
+      "id": "mend",
+      "title": {
+        "en": "Mend one thing instead of throwing it away",
+        "hi": "एक चीज़ फेंकने की जगह ठीक करना"
+      }
+    },
+    {
+      "id": "saying",
+      "title": {
+        "en": "Ask someone for a saying from their home",
+        "hi": "किसी से उनके घर की एक कहावत पूछना"
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q-kantha",
+      "item": "kantha",
+      "question": {
+        "en": "What is kantha traditionally made from?",
+        "hi": "कांथा पारंपरिक रूप से किससे बनता है?"
+      },
+      "options": [
+        {
+          "en": "Layers of old cloth",
+          "hi": "पुराने कपड़े की परतों से"
+        },
+        {
+          "en": "Woven grass",
+          "hi": "बुनी हुई घास से"
+        },
+        {
+          "en": "Clay",
+          "hi": "मिट्टी से"
+        }
+      ],
+      "answer": 0,
+      "why": {
+        "en": "Old saris are layered and stitched together by hand.",
+        "hi": "पुरानी साड़ियों की परतें हाथ से सिली जाती हैं।"
+      }
+    },
+    {
+      "id": "q-warli",
+      "item": "warli",
+      "question": {
+        "en": "What gives Warli paintings their white colour?",
+        "hi": "वारली चित्रों का सफ़ेद रंग किससे आता है?"
+      },
+      "options": [
+        {
+          "en": "Rice paste",
+          "hi": "चावल के पेस्ट से"
+        },
+        {
+          "en": "Chalk",
+          "hi": "चॉक से"
+        },
+        {
+          "en": "Milk",
+          "hi": "दूध से"
+        }
+      ],
+      "answer": 0,
+      "why": {
+        "en": "The white is made from rice paste and water.",
+        "hi": "सफ़ेद रंग चावल के पेस्ट और पानी से बनता है।"
+      }
+    },
+    {
+      "id": "q-ektara",
+      "item": "baul",
+      "question": {
+        "en": "How many strings does an ektara have?",
+        "hi": "एकतारा में कितने तार होते हैं?"
+      },
+      "options": [
+        {
+          "en": "One",
+          "hi": "एक"
+        },
+        {
+          "en": "Four",
+          "hi": "चार"
+        },
+        {
+          "en": "Seven",
+          "hi": "सात"
+        }
+      ],
+      "answer": 0,
+      "why": {
+        "en": "Its name says so: ek means one, and tar means string.",
+        "hi": "नाम ही बताता है: एक तार।"
+      }
+    },
+    {
+      "id": "q-idli",
+      "item": "idli",
+      "question": {
+        "en": "What must idli batter do before it is steamed?",
+        "hi": "भाप में पकाने से पहले इडली के घोल को क्या होना चाहिए?"
+      },
+      "options": [
+        {
+          "en": "Ferment",
+          "hi": "ख़मीर उठना"
+        },
+        {
+          "en": "Freeze",
+          "hi": "जमना"
+        },
+        {
+          "en": "Dry in the sun",
+          "hi": "धूप में सूखना"
+        }
+      ],
+      "answer": 0,
+      "why": {
+        "en": "The rice and lentil batter is left to ferment, often overnight.",
+        "hi": "चावल-दाल के घोल को ख़मीर उठने के लिए छोड़ा जाता है, अक्सर रात भर।"
+      }
+    },
+    {
+      "id": "q-drop",
+      "item": "drop",
+      "question": {
+        "en": "\"Boond boond se ghada bharta hai\" is about what?",
+        "hi": "'बूँद-बूँद से घड़ा भरता है' किस बारे में है?"
+      },
+      "options": [
+        {
+          "en": "Small steps adding up",
+          "hi": "छोटे क़दमों का जुड़ते जाना"
+        },
+        {
+          "en": "Saving water in summer",
+          "hi": "गर्मी में पानी बचाना"
+        },
+        {
+          "en": "Choosing a good pot",
+          "hi": "अच्छा घड़ा चुनना"
+        }
+      ],
+      "answer": 0,
+      "why": {
+        "en": "Drop by drop, the pot fills.",
+        "hi": "थोड़ा-थोड़ा करके बहुत हो जाता है।"
+      }
+    }
+  ]
+}

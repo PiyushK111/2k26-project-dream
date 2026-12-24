@@ -1,0 +1,31 @@
+# Help from every tab, offline and signed out: one tap opens it, the second would dial.
+# Runs after first-run.yml. setAirplaneMode works on Android only.
+appId: com.uday.app
+---
+- setAirplaneMode: enabled
+- launchApp
+- tapOn: 'Today'
+- tapOn:
+    id: 'help-button'
+- assertVisible:
+    id: 'call-.*'
+- back
+- tapOn: 'Plan'
+- tapOn:
+    id: 'help-button'
+- assertVisible:
+    id: 'call-.*'
+- back
+- tapOn: 'Learn'
+- tapOn:
+    id: 'help-button'
+- assertVisible:
+    id: 'call-.*'
+- back
+- tapOn: 'Practice'
+- tapOn:
+    id: 'help-button'
+- assertVisible:
+    id: 'call-.*'
+- back
+- setAirplaneMode: disabled

@@ -1,0 +1,311 @@
+[
+  {
+    "id": "lowMood-1",
+    "path": "lowMood",
+    "order": 1,
+    "minutes": 2,
+    "version": 1,
+    "review_status": "draft",
+    "reviewed_by": null,
+    "sources": [
+      {
+        "title": "NHS, Low mood, sadness and depression",
+        "url": "https://www.nhs.uk/mental-health/feelings-symptoms-behaviours/feelings-and-symptoms/low-mood-sadness-depression/"
+      },
+      {
+        "title": "Uphoff et al. (2020), Behavioural activation therapy for depression in adults, Cochrane Database of Systematic Reviews",
+        "url": "https://doi.org/10.1002/14651858.CD013305.pub2"
+      }
+    ],
+    "text": {
+      "en": {
+        "title": "The less we do, the less we feel like doing",
+        "what": [
+          "When your mood is low, everything costs more. You cancel plans, stay in bed longer, let messages wait. Each choice makes sense in the moment, because you are tired.",
+          "Then the days get emptier, and the mood often gets heavier with them."
+        ],
+        "why": [
+          "Good feelings often come from things we do: finishing something small, sunlight, a chat, music. When we stop doing them, we also lose the moments that used to lift us. With fewer of those, energy drops further.",
+          "People who study low mood describe this as a circle. Doing less leads to feeling worse, which leads to doing less. It is how low mood works, not a weakness in you.",
+          "The useful part is that a circle can be entered from the side of doing. You do not have to feel better first."
+        ],
+        "try": [
+          "Think of one small thing you used to do that you have stopped. Not the biggest one. Perhaps opening the curtains, making proper tea, or sitting outside.",
+          "Do it once today, even if it feels flat. You are not testing whether it makes you happy. You are only opening the circle a little."
+        ],
+        "action": {
+          "title": "Do one small thing I have stopped doing",
+          "tiny": "Open the curtains"
+        }
+      },
+      "hi": {
+        "title": "जितना कम करते हैं, उतना कम मन करता है",
+        "what": [
+          "मन उदास हो तो हर काम भारी लगता है। आप मिलना टाल देते हैं, देर तक बिस्तर में रहते हैं, मैसेज पड़े रहने देते हैं। उस पल में हर फ़ैसला ठीक लगता है, क्योंकि आप थके हुए हैं।",
+          "फिर दिन ख़ाली होते जाते हैं, और अक्सर मन भी साथ-साथ भारी होता जाता है।"
+        ],
+        "why": [
+          "अच्छा महसूस होना अक्सर उन चीज़ों से आता है जो हम करते हैं: कोई छोटा काम पूरा करना, धूप, बातचीत, संगीत। जब ये छूटती हैं, तो वे पल भी छूट जाते हैं जो मन को उठाते थे। ऐसे पल कम हों तो ताक़त और घटती है।",
+          "उदासी पर काम करने वाले लोग इसे एक चक्र बताते हैं। कम करने से मन और ख़राब होता है, और फिर हम और कम करते हैं। उदासी ऐसे ही काम करती है, यह आपकी कमज़ोरी नहीं।",
+          "अच्छी बात यह है कि इस चक्र में 'करने' की तरफ़ से घुसा जा सकता है। पहले अच्छा महसूस होना ज़रूरी नहीं।"
+        ],
+        "try": [
+          "कोई एक छोटी चीज़ सोचें जो आप पहले करते थे और अब छूट गई है। सबसे बड़ी नहीं। शायद परदे खोलना, ढंग से चाय बनाना, या बाहर बैठना।",
+          "आज उसे एक बार करें, चाहे फीका ही लगे। आप यह नहीं जाँच रहे कि ख़ुशी मिली या नहीं। आप बस चक्र को थोड़ा-सा खोल रहे हैं।"
+        ],
+        "action": {
+          "title": "एक छूटी हुई छोटी चीज़ करना",
+          "tiny": "परदे खोलना"
+        }
+      }
+    }
+  },
+  {
+    "id": "lowMood-2",
+    "path": "lowMood",
+    "order": 2,
+    "minutes": 2,
+    "version": 1,
+    "review_status": "draft",
+    "reviewed_by": null,
+    "sources": [
+      {
+        "title": "Uphoff et al. (2020), Behavioural activation therapy for depression in adults, Cochrane Database of Systematic Reviews",
+        "url": "https://doi.org/10.1002/14651858.CD013305.pub2"
+      },
+      {
+        "title": "NHS, Low mood, sadness and depression",
+        "url": "https://www.nhs.uk/mental-health/feelings-symptoms-behaviours/feelings-and-symptoms/low-mood-sadness-depression/"
+      }
+    ],
+    "text": {
+      "en": {
+        "title": "Start before you feel ready",
+        "what": [
+          "Many of us wait for motivation. We think: when I feel better, I will go out, call, tidy up. In a low mood, that feeling can take a very long time to arrive.",
+          "So the waiting itself becomes part of the problem."
+        ],
+        "why": [
+          "We imagine that the feeling comes first and the doing comes after. Often it is the other way round. A few minutes into a walk, the walk becomes possible.",
+          "Approaches that help people plan and do small, meaningful activities have been studied as support for depression, and reviews suggest they can help many people. They do not begin with willpower. They begin with steps small enough to do on a bad day.",
+          "Small is not a poor version of the real thing. Small is what makes it possible to begin."
+        ],
+        "try": [
+          "Pick one task and shrink it until it feels almost silly. Not \"clean the kitchen\" but \"wash one cup\". Not \"exercise\" but \"put on my shoes\".",
+          "Do only that. If you want to stop afterwards, stop. You kept your word to yourself, and that counts."
+        ],
+        "action": {
+          "title": "Do a two-minute version of one task",
+          "tiny": "Wash one cup"
+        }
+      },
+      "hi": {
+        "title": "मन बनने से पहले शुरू करें",
+        "what": [
+          "हममें से कई लोग मन बनने का इंतज़ार करते हैं। सोचते हैं: जब अच्छा लगेगा तब बाहर जाऊँगा, फ़ोन करूँगा, घर ठीक करूँगा। उदासी में वह एहसास आने में बहुत समय लग सकता है।",
+          "इस तरह इंतज़ार ही परेशानी का हिस्सा बन जाता है।"
+        ],
+        "why": [
+          "हमें लगता है कि पहले मन बनता है, फिर काम होता है। अक्सर उल्टा होता है। चलना शुरू करने के कुछ मिनट बाद ही चलना मुमकिन लगने लगता है।",
+          "छोटे और मायने रखने वाले काम तय करके करने के तरीक़ों पर डिप्रेशन में मदद के लिए शोध हुआ है, और समीक्षाएँ बताती हैं कि इनसे कई लोगों को मदद मिल सकती है। इनकी शुरुआत इच्छाशक्ति से नहीं होती। शुरुआत इतने छोटे क़दम से होती है जो बुरे दिन में भी हो सके।",
+          "छोटा क़दम असली काम का घटिया रूप नहीं है। छोटा होने से ही शुरुआत हो पाती है।"
+        ],
+        "try": [
+          "एक काम चुनें और उसे तब तक छोटा करें जब तक वह लगभग मज़ाक न लगे। 'रसोई साफ़ करना' नहीं, 'एक कप धोना'। 'कसरत' नहीं, 'जूते पहनना'।",
+          "बस उतना ही करें। उसके बाद रुकने का मन हो तो रुक जाएँ। आपने ख़ुद से किया वादा निभाया, और यह गिना जाता है।"
+        ],
+        "action": {
+          "title": "एक काम का दो मिनट वाला रूप करना",
+          "tiny": "एक कप धोना"
+        }
+      }
+    }
+  },
+  {
+    "id": "lowMood-3",
+    "path": "lowMood",
+    "order": 3,
+    "minutes": 2,
+    "version": 1,
+    "review_status": "draft",
+    "reviewed_by": null,
+    "sources": [
+      {
+        "title": "NHS Every Mind Matters, Sleep problems",
+        "url": "https://www.nhs.uk/every-mind-matters/mental-health-issues/sleep/"
+      },
+      {
+        "title": "NHS, Low mood, sadness and depression",
+        "url": "https://www.nhs.uk/mental-health/feelings-symptoms-behaviours/feelings-and-symptoms/low-mood-sadness-depression/"
+      }
+    ],
+    "text": {
+      "en": {
+        "title": "Sleep when your mood is low",
+        "what": [
+          "Low mood and sleep pull on each other. Some people lie awake at three in the morning. Others sleep for ten hours and wake up tired.",
+          "After a bad night the world looks greyer, and the next evening you may already dread going to bed."
+        ],
+        "why": [
+          "Sleep and mood affect each other in both directions. Worry and sadness can keep the mind busy at night, and poor sleep makes feelings harder to carry the next day.",
+          "The body likes rhythm. Getting up at about the same time, seeing daylight early, and having a quiet stretch before bed all give it a signal. Long naps and a phone in the dark can blur that signal.",
+          "One bad night is not a disaster, and trying very hard to sleep tends to push it away. If poor sleep goes on for weeks or makes days hard to manage, it is worth telling a doctor."
+        ],
+        "try": [
+          "Choose a time to get up tomorrow and keep to it, whatever the night was like. Soon after, stand in daylight for a few minutes.",
+          "If you lie awake for a long time, get up, sit somewhere dim and quiet, and go back when you feel sleepy."
+        ],
+        "action": {
+          "title": "Get up at my chosen time and stand in daylight",
+          "tiny": "Stand by a window for one minute"
+        }
+      },
+      "hi": {
+        "title": "उदास मन और नींद",
+        "what": [
+          "उदासी और नींद एक-दूसरे को खींचते हैं। कोई रात के तीन बजे जागता रहता है, कोई दस घंटे सोकर भी थका उठता है।",
+          "ख़राब रात के बाद दुनिया और फीकी लगती है, और अगली शाम सोने जाने से ही घबराहट होने लगती है।"
+        ],
+        "why": [
+          "नींद और मूड का असर दोनों तरफ़ चलता है। चिंता और उदासी रात में मन को व्यस्त रखती हैं, और ख़राब नींद से अगले दिन भावनाएँ सँभालना मुश्किल हो जाता है।",
+          "शरीर को लय पसंद है। लगभग एक ही समय पर उठना, सुबह की रोशनी देखना और सोने से पहले थोड़ा शांत समय, ये सब उसे इशारा देते हैं। लंबी झपकी और अँधेरे में फ़ोन उस इशारे को धुँधला कर सकते हैं।",
+          "एक ख़राब रात कोई आफ़त नहीं है, और सोने की बहुत ज़्यादा कोशिश नींद को दूर धकेलती है। अगर हफ़्तों तक नींद ख़राब रहे या दिन सँभालना मुश्किल हो, तो डॉक्टर को बताना अच्छा है।"
+        ],
+        "try": [
+          "कल उठने का एक समय चुनें और उसी पर उठें, रात जैसी भी रही हो। उसके थोड़ी देर बाद कुछ मिनट दिन की रोशनी में खड़े रहें।",
+          "अगर बहुत देर तक नींद न आए, तो उठकर किसी शांत, कम रोशनी वाली जगह बैठें, और नींद आने पर वापस जाएँ।"
+        ],
+        "action": {
+          "title": "तय समय पर उठकर रोशनी में खड़े होना",
+          "tiny": "एक मिनट खिड़की के पास खड़े होना"
+        }
+      }
+    }
+  },
+  {
+    "id": "lowMood-4",
+    "path": "lowMood",
+    "order": 4,
+    "minutes": 2,
+    "version": 1,
+    "review_status": "draft",
+    "reviewed_by": null,
+    "sources": [
+      {
+        "title": "Noetel et al. (2024), Effect of exercise for depression, BMJ",
+        "url": "https://doi.org/10.1136/bmj-2023-075847"
+      },
+      {
+        "title": "WHO, Physical activity",
+        "url": "https://www.who.int/news-room/fact-sheets/detail/physical-activity"
+      }
+    ],
+    "text": {
+      "en": {
+        "title": "Moving a little",
+        "what": [
+          "When you feel low, being told to exercise can sound like one more thing you are not doing. So let us talk about moving, which is smaller and kinder.",
+          "Walking to the corner is moving. Stretching beside the bed is moving. Dancing badly to one song is moving."
+        ],
+        "why": [
+          "A large review of studies found that exercise, such as walking or jogging, yoga and strength training, was linked with lower symptoms of depression for many people. It is one support among several, not a replacement for care.",
+          "The World Health Organization says that some activity is better than none, and that all movement counts.",
+          "Movement also gives you other things: daylight, a change of view, and the feeling of having done something."
+        ],
+        "try": [
+          "Choose something you dislike the least. Decide when, for example after lunch. Then do five minutes.",
+          "If you have a health condition, pain, or have not been active for a long time, ask a doctor what is safe for you."
+        ],
+        "action": {
+          "title": "Walk or stretch for five minutes",
+          "tiny": "Stand up and stretch once"
+        }
+      },
+      "hi": {
+        "title": "थोड़ा-सा हिलना",
+        "what": [
+          "मन उदास हो और कोई कहे 'कसरत करो', तो लगता है एक और काम है जो मैं नहीं कर रहा। इसलिए हम हिलने-डुलने की बात करते हैं, जो छोटा और नरम है।",
+          "नुक्कड़ तक चलना हिलना है। बिस्तर के पास अंगड़ाई लेना हिलना है। एक गाने पर बेढंगा नाचना भी हिलना है।"
+        ],
+        "why": [
+          "कई अध्ययनों की एक बड़ी समीक्षा में पाया गया कि चलना या हल्की दौड़, योग और ताक़त वाली कसरत से कई लोगों में डिप्रेशन के लक्षण कम दिखे। यह कई सहारों में से एक है, इलाज की जगह नहीं।",
+          "विश्व स्वास्थ्य संगठन कहता है कि कुछ न करने से थोड़ा करना बेहतर है, और हर तरह का हिलना गिना जाता है।",
+          "हिलने से और भी कुछ मिलता है: दिन की रोशनी, नज़ारे में बदलाव, और कुछ कर लेने का एहसास।"
+        ],
+        "try": [
+          "वह चुनें जो आपको सबसे कम नापसंद हो। समय तय करें, जैसे दोपहर के खाने के बाद। फिर पाँच मिनट करें।",
+          "अगर आपको कोई बीमारी या दर्द है, या लंबे समय से हिलना-डुलना कम रहा है, तो डॉक्टर से पूछें कि आपके लिए क्या सुरक्षित है।"
+        ],
+        "action": {
+          "title": "पाँच मिनट चलना या अंगड़ाई लेना",
+          "tiny": "खड़े होकर एक बार अंगड़ाई लेना"
+        }
+      }
+    }
+  },
+  {
+    "id": "lowMood-5",
+    "path": "lowMood",
+    "order": 5,
+    "minutes": 2,
+    "version": 1,
+    "review_status": "draft",
+    "reviewed_by": null,
+    "sources": [
+      {
+        "title": "WHO, Depressive disorder (depression)",
+        "url": "https://www.who.int/news-room/fact-sheets/detail/depression"
+      },
+      {
+        "title": "National Institute of Mental Health, Depression",
+        "url": "https://www.nimh.nih.gov/health/topics/depression"
+      },
+      {
+        "title": "NHS, Low mood, sadness and depression",
+        "url": "https://www.nhs.uk/mental-health/feelings-symptoms-behaviours/feelings-and-symptoms/low-mood-sadness-depression/"
+      }
+    ],
+    "text": {
+      "en": {
+        "title": "When to ask for professional help",
+        "what": [
+          "Everyone has low days. Sometimes the low mood stays, and it begins to touch sleep, appetite, work, and the people around you.",
+          "Many people wait a long time before telling anyone. They think it is not serious enough, or that they should manage alone."
+        ],
+        "why": [
+          "Depression is a common health condition. The World Health Organization says there are effective treatments, including talking treatments and medicines. Needing them says nothing about your strength.",
+          "Health services suggest seeing a doctor if a low mood lasts most of the day for more than about two weeks, if you no longer enjoy things you used to, or if it makes daily life hard.",
+          "If you have thoughts of harming yourself, do not wait for two weeks. Open Help in this app, call a helpline, or go to someone you trust today."
+        ],
+        "try": [
+          "Write three short lines you could show to a doctor or a trusted person: what has changed, since when, and what is hardest. You can hand over the note and say nothing.",
+          "Asking for help is a small step too. You can do it on a tired day."
+        ],
+        "action": {
+          "title": "Write three lines about how I have been",
+          "tiny": "Write one line about how I have been"
+        }
+      },
+      "hi": {
+        "title": "विशेषज्ञ से मदद कब माँगें",
+        "what": [
+          "बुरे दिन सबके आते हैं। कभी-कभी उदासी टिक जाती है, और नींद, भूख, काम और आस-पास के लोगों पर असर डालने लगती है।",
+          "कई लोग किसी को बताने में बहुत देर करते हैं। उन्हें लगता है कि बात इतनी गंभीर नहीं, या इसे अकेले ही सँभालना चाहिए।"
+        ],
+        "why": [
+          "डिप्रेशन एक आम स्वास्थ्य समस्या है। विश्व स्वास्थ्य संगठन के अनुसार इसके असरदार इलाज हैं, जिनमें बातचीत वाली थेरेपी और दवाएँ शामिल हैं। इनकी ज़रूरत पड़ना आपकी ताक़त के बारे में कुछ नहीं कहता।",
+          "स्वास्थ्य सेवाएँ सलाह देती हैं कि डॉक्टर से मिलें अगर उदासी दो हफ़्ते से ज़्यादा, दिन के ज़्यादातर समय रहे, अगर पसंद की चीज़ों में मन न लगे, या रोज़ का जीवन मुश्किल हो जाए।",
+          "अगर ख़ुद को नुकसान पहुँचाने के ख़याल आएँ, तो दो हफ़्ते का इंतज़ार न करें। इस ऐप में 'मदद' खोलें, हेल्पलाइन पर कॉल करें, या आज ही किसी भरोसेमंद व्यक्ति के पास जाएँ।"
+        ],
+        "try": [
+          "तीन छोटी पंक्तियाँ लिखें जो आप डॉक्टर या किसी भरोसेमंद व्यक्ति को दिखा सकें: क्या बदला है, कब से, और सबसे मुश्किल क्या है। आप बिना कुछ बोले यह काग़ज़ दे सकते हैं।",
+          "मदद माँगना भी एक छोटा क़दम है। इसे थके हुए दिन में भी किया जा सकता है।"
+        ],
+        "action": {
+          "title": "अपने हाल के बारे में तीन पंक्तियाँ लिखना",
+          "tiny": "अपने हाल के बारे में एक पंक्ति लिखना"
+        }
+      }
+    }
+  }
+]

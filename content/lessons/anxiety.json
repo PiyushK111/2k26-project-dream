@@ -1,0 +1,303 @@
+[
+  {
+    "id": "anxiety-1",
+    "path": "anxiety",
+    "order": 1,
+    "minutes": 2,
+    "version": 1,
+    "review_status": "draft",
+    "reviewed_by": null,
+    "sources": [
+      {
+        "title": "NHS Every Mind Matters, Anxiety",
+        "url": "https://www.nhs.uk/every-mind-matters/mental-health-issues/anxiety/"
+      },
+      {
+        "title": "National Institute of Mental Health, Anxiety disorders",
+        "url": "https://www.nimh.nih.gov/health/topics/anxiety-disorders"
+      }
+    ],
+    "text": {
+      "en": {
+        "title": "Your body's alarm",
+        "what": [
+          "Your heart races. Your hands sweat, your stomach turns, your breath gets short. It can feel as if something is badly wrong, even when you are sitting on your own sofa.",
+          "This is what anxiety often feels like from the inside."
+        ],
+        "why": [
+          "The body has an alarm that helped people survive danger. It speeds up the heart and breath so that you can run or fight. It works fast, and it does not stop to check whether the danger is a tiger or an email.",
+          "Feeling anxious now and then is part of being human. When it is there most days, is very strong, or stops you from living as you want, it may be an anxiety disorder, and there are treatments that help.",
+          "Some signs, such as chest pain or trouble breathing, can also have other causes. If they are new, strong, or worry you, get medical help."
+        ],
+        "try": [
+          "Next time the alarm goes off, name it quietly: \"This is my alarm. It is loud. It is trying to protect me.\"",
+          "Then notice three signs in your body, one by one, as if describing the weather. You do not have to make them go away."
+        ],
+        "action": {
+          "title": "Name my alarm and three signs of it",
+          "tiny": "Say: \"This is my alarm\""
+        }
+      },
+      "hi": {
+        "title": "शरीर का अलार्म",
+        "what": [
+          "दिल तेज़ धड़कता है। हथेलियों में पसीना, पेट में हलचल, साँस छोटी। लगता है कुछ बहुत ग़लत है, जबकि आप अपने ही सोफ़े पर बैठे हैं।",
+          "घबराहट अंदर से अक्सर ऐसी ही लगती है।"
+        ],
+        "why": [
+          "शरीर में एक अलार्म है जिसने इंसान को ख़तरों से बचाया है। यह दिल और साँस को तेज़ करता है ताकि आप भाग सकें या लड़ सकें। यह बहुत तेज़ चलता है और यह देखने नहीं रुकता कि सामने शेर है या ईमेल।",
+          "कभी-कभी घबराना इंसान होने का हिस्सा है। जब यह ज़्यादातर दिनों में रहे, बहुत तेज़ हो, या मनचाहा जीवन जीने से रोके, तो यह एंग्ज़ायटी डिसऑर्डर हो सकता है, और इसके मददगार इलाज हैं।",
+          "सीने में दर्द या साँस लेने में तकलीफ़ जैसे लक्षणों की दूसरी वजहें भी हो सकती हैं। अगर वे नए हों, तेज़ हों या आपको चिंता दें, तो डॉक्टरी मदद लें।"
+        ],
+        "try": [
+          "अगली बार अलार्म बजे, तो धीरे से उसका नाम लें: 'यह मेरा अलार्म है। यह तेज़ है। यह मुझे बचाना चाहता है।'",
+          "फिर शरीर के तीन इशारों पर एक-एक करके ध्यान दें, जैसे मौसम का हाल बता रहे हों। उन्हें भगाना ज़रूरी नहीं।"
+        ],
+        "action": {
+          "title": "अपने अलार्म और उसके तीन इशारों का नाम लेना",
+          "tiny": "कहना: 'यह मेरा अलार्म है'"
+        }
+      }
+    }
+  },
+  {
+    "id": "anxiety-2",
+    "path": "anxiety",
+    "order": 2,
+    "minutes": 2,
+    "version": 1,
+    "review_status": "draft",
+    "reviewed_by": null,
+    "sources": [
+      {
+        "title": "Balban et al. (2023), Brief structured respiration practices, Cell Reports Medicine",
+        "url": "https://doi.org/10.1016/j.xcrm.2022.100895"
+      },
+      {
+        "title": "NHS, Breathing exercises for stress",
+        "url": "https://www.nhs.uk/mental-health/self-help/guides-tools-and-activities/breathing-exercises-for-stress/"
+      }
+    ],
+    "text": {
+      "en": {
+        "title": "A slower breath",
+        "what": [
+          "When you are anxious, breathing gets quick and high in the chest. You may not notice until someone points it out.",
+          "You cannot order your heart to slow down. Breath is different: it runs by itself, and you can also steer it."
+        ],
+        "why": [
+          "Slow breathing, with a longer breath out, is a way of telling the body that it can ease off. In one study, people who did five minutes of breathing practice a day for a month reported better mood, and those who lengthened the breath out improved the most.",
+          "It will not remove the cause of a worry. It can make a little room, so that you can think about the next step.",
+          "Some people feel dizzy or more anxious when they focus on breath. If that is you, stop, breathe normally, and use your senses instead: look, touch, listen."
+        ],
+        "try": [
+          "Breathe in gently through your nose for a count of four. Breathe out slowly for a count of six. Do that five times.",
+          "Practise when you are calm, so that it feels familiar when you need it."
+        ],
+        "action": {
+          "title": "Take five slow breaths, in 4 and out 6",
+          "tiny": "Take one slow breath out"
+        }
+      },
+      "hi": {
+        "title": "धीमी साँस",
+        "what": [
+          "घबराहट में साँस तेज़ और ऊपर-ऊपर चलने लगती है। अक्सर पता भी नहीं चलता, जब तक कोई बताए नहीं।",
+          "दिल को धीमा होने का हुक्म नहीं दे सकते। साँस अलग है: यह अपने आप चलती है, और इसे आप भी चला सकते हैं।"
+        ],
+        "why": [
+          "धीमी साँस, जिसमें साँस छोड़ना लंबा हो, शरीर को यह बताने का तरीक़ा है कि अब ढीला पड़ सकते हैं। एक अध्ययन में जिन लोगों ने एक महीने तक रोज़ पाँच मिनट साँस का अभ्यास किया, उन्होंने बेहतर मूड बताया, और साँस छोड़ना लंबा करने वालों में सबसे ज़्यादा फ़र्क़ दिखा।",
+          "इससे चिंता की वजह नहीं जाती। पर थोड़ी जगह बनती है, ताकि आप अगले क़दम के बारे में सोच सकें।",
+          "कुछ लोगों को साँस पर ध्यान देने से चक्कर या ज़्यादा घबराहट होती है। अगर आपके साथ ऐसा हो तो रुक जाएँ, सामान्य साँस लें, और इंद्रियों का सहारा लें: देखें, छुएँ, सुनें।"
+        ],
+        "try": [
+          "चार तक गिनते हुए नाक से आराम से साँस लें। छह तक गिनते हुए धीरे-धीरे छोड़ें। ऐसा पाँच बार करें।",
+          "जब मन शांत हो तब अभ्यास करें, ताकि ज़रूरत के समय यह जाना-पहचाना लगे।"
+        ],
+        "action": {
+          "title": "पाँच धीमी साँसें लेना, 4 में अंदर, 6 में बाहर",
+          "tiny": "एक बार धीरे से साँस छोड़ना"
+        }
+      }
+    }
+  },
+  {
+    "id": "anxiety-3",
+    "path": "anxiety",
+    "order": 3,
+    "minutes": 2,
+    "version": 1,
+    "review_status": "draft",
+    "reviewed_by": null,
+    "sources": [
+      {
+        "title": "NHS Every Mind Matters, Facing your fears",
+        "url": "https://www.nhs.uk/every-mind-matters/mental-wellbeing-tips/self-help-cbt-techniques/facing-your-fears/"
+      },
+      {
+        "title": "Craske et al. (2014), Maximizing exposure therapy, Behaviour Research and Therapy",
+        "url": "https://doi.org/10.1016/j.brat.2014.04.006"
+      }
+    ],
+    "text": {
+      "en": {
+        "title": "What avoiding does",
+        "what": [
+          "If something scares you, stepping away brings quick relief. You skip the call, take the stairs instead of the lift, stay home from the gathering. The fear drops at once.",
+          "But next time the same thing feels a little scarier, and the list of things you avoid grows."
+        ],
+        "why": [
+          "Relief teaches the mind that the thing was dangerous and that leaving saved you. You never get the chance to see what would really have happened.",
+          "Therapists often help people face fears in planned steps. Each step lets the mind learn something new: it was hard, and I managed, and the worst did not come.",
+          "This is for everyday fears. If something is truly unsafe, avoiding it is wise. If your fear comes from trauma, or is very strong, do this with a professional and not alone."
+        ],
+        "try": [
+          "Pick one small thing you have been avoiding. Write a ladder with three steps, from easy to harder. For a phone call: write what you want to say, call and hang up before it rings, call for one minute.",
+          "Take only the first step today. Stay with it until the feeling eases a little, if you can."
+        ],
+        "action": {
+          "title": "Take the first step on my ladder",
+          "tiny": "Write down one thing I avoid"
+        }
+      },
+      "hi": {
+        "title": "टालने से क्या होता है",
+        "what": [
+          "कोई चीज़ डराए तो उससे हटते ही राहत मिलती है। आप कॉल टाल देते हैं, लिफ़्ट की जगह सीढ़ी लेते हैं, महफ़िल में नहीं जाते। डर तुरंत घट जाता है।",
+          "पर अगली बार वही चीज़ थोड़ी और डरावनी लगती है, और टाली जाने वाली चीज़ों की सूची बढ़ती जाती है।"
+        ],
+        "why": [
+          "राहत मन को सिखाती है कि वह चीज़ ख़तरनाक थी और हटने से आप बच गए। असल में क्या होता, यह देखने का मौक़ा ही नहीं मिलता।",
+          "थेरेपिस्ट अक्सर लोगों को तय किए हुए छोटे क़दमों में डर का सामना करने में मदद करते हैं। हर क़दम से मन कुछ नया सीखता है: मुश्किल था, मैंने सँभाल लिया, और सबसे बुरा नहीं हुआ।",
+          "यह रोज़मर्रा के डर के लिए है। अगर कोई चीज़ सच में असुरक्षित है, तो उससे बचना समझदारी है। अगर डर किसी सदमे से जुड़ा है या बहुत तेज़ है, तो यह अकेले नहीं, किसी विशेषज्ञ के साथ करें।"
+        ],
+        "try": [
+          "एक छोटी चीज़ चुनें जिसे आप टाल रहे हैं। तीन पायदान की एक सीढ़ी लिखें, आसान से मुश्किल तक। फ़ोन कॉल के लिए: जो कहना है वह लिखना, नंबर मिलाकर घंटी बजने से पहले काट देना, एक मिनट बात करना।",
+          "आज सिर्फ़ पहला पायदान चढ़ें। हो सके तो तब तक वहीं रहें जब तक घबराहट थोड़ी घट न जाए।"
+        ],
+        "action": {
+          "title": "अपनी सीढ़ी का पहला पायदान चढ़ना",
+          "tiny": "एक चीज़ लिखना जिसे मैं टालता/टालती हूँ"
+        }
+      }
+    }
+  },
+  {
+    "id": "anxiety-4",
+    "path": "anxiety",
+    "order": 4,
+    "minutes": 2,
+    "version": 1,
+    "review_status": "draft",
+    "reviewed_by": null,
+    "sources": [
+      {
+        "title": "NHS Every Mind Matters, Tackling your worries",
+        "url": "https://www.nhs.uk/every-mind-matters/mental-wellbeing-tips/self-help-cbt-techniques/tackling-your-worries/"
+      }
+    ],
+    "text": {
+      "en": {
+        "title": "A time for worry",
+        "what": [
+          "Worry likes the night. It turns up when you are trying to sleep, eat, or listen to a friend. If you tell it to go away, it usually comes back louder.",
+          "You may feel that worrying is a way of staying prepared."
+        ],
+        "why": [
+          "Some worries are about things you can act on. Others are \"what if\" questions with no answer today. When both arrive together, all day long, neither gets proper attention.",
+          "The NHS suggests setting aside a short time for worry, writing the worries down, and leaving them until then. It does not forbid the thoughts. It gives them an appointment.",
+          "Many worries look smaller at the appointed time. The ones that are still big are easier to work on when you are not half asleep."
+        ],
+        "try": [
+          "Choose ten minutes today, not close to bedtime. When a worry comes before that, write a few words and tell it: \"Later, at six.\"",
+          "At six, read the list. Beside each one, write either a first step or \"not in my hands\". When the time is up, do something with your hands: wash up, water a plant, fold clothes."
+        ],
+        "action": {
+          "title": "Have ten minutes of worry time",
+          "tiny": "Write one worry down for later"
+        }
+      },
+      "hi": {
+        "title": "चिंता का एक समय",
+        "what": [
+          "चिंता को रात पसंद है। वह तब आती है जब आप सोना, खाना या किसी दोस्त को सुनना चाहते हैं। उसे भगाओ, तो अक्सर और ज़ोर से लौटती है।",
+          "शायद लगता है कि चिंता करना तैयार रहने का एक तरीक़ा है।"
+        ],
+        "why": [
+          "कुछ चिंताएँ ऐसी होती हैं जिन पर कुछ किया जा सकता है। कुछ 'अगर ऐसा हुआ तो' वाले सवाल होते हैं, जिनका आज कोई जवाब नहीं। जब दोनों दिन भर साथ आती हैं, तो किसी पर ठीक से ध्यान नहीं जाता।",
+          "ब्रिटेन की स्वास्थ्य सेवा NHS सुझाती है कि चिंता के लिए एक छोटा समय तय करें, चिंताएँ लिख लें, और तब तक छोड़ दें। इसमें ख़याल मना नहीं हैं। उन्हें बस एक समय दे दिया जाता है।",
+          "तय समय आने तक कई चिंताएँ छोटी लगने लगती हैं। जो तब भी बड़ी हों, उन पर काम करना आधी नींद से ज़्यादा आसान होता है।"
+        ],
+        "try": [
+          "आज के दस मिनट चुनें, सोने के समय के पास नहीं। उससे पहले कोई चिंता आए, तो दो-चार शब्द लिखें और उससे कहें: 'बाद में, छह बजे।'",
+          "छह बजे सूची पढ़ें। हर चिंता के आगे या तो पहला क़दम लिखें, या 'मेरे हाथ में नहीं'। समय पूरा हो तो हाथों से कुछ करें: बर्तन धोएँ, पौधे को पानी दें, कपड़े तह करें।"
+        ],
+        "action": {
+          "title": "दस मिनट का चिंता का समय रखना",
+          "tiny": "एक चिंता बाद के लिए लिख लेना"
+        }
+      }
+    }
+  },
+  {
+    "id": "anxiety-5",
+    "path": "anxiety",
+    "order": 5,
+    "minutes": 2,
+    "version": 1,
+    "review_status": "draft",
+    "reviewed_by": null,
+    "sources": [
+      {
+        "title": "NHS Every Mind Matters, Anxiety",
+        "url": "https://www.nhs.uk/every-mind-matters/mental-health-issues/anxiety/"
+      },
+      {
+        "title": "National Institute of Mental Health, Anxiety disorders",
+        "url": "https://www.nimh.nih.gov/health/topics/anxiety-disorders"
+      }
+    ],
+    "text": {
+      "en": {
+        "title": "Coming back to now",
+        "what": [
+          "Anxiety lives mostly in the future. Your body is in the room, but your mind is in tomorrow's meeting, or in a conversation that may never happen.",
+          "You read the same line four times. Someone speaks, and you nod without hearing."
+        ],
+        "why": [
+          "The mind can hold only so much at once. When you give it something real to notice, a colour, a texture, a sound, there is less room for the next \"what if\".",
+          "Grounding is a name for simple ways of doing this. It is not magic, and it does not solve the problem that worries you. It is a handrail until the wave passes.",
+          "If anxiety keeps you from work, sleep or people for weeks, a doctor or therapist can offer more than a handrail."
+        ],
+        "try": [
+          "Look around and name five things you can see. Touch four things. Listen for three sounds. Notice two smells and one taste.",
+          "Go slowly. If your mind wanders off, bring it back to the next thing, as you would lead a small child by the hand."
+        ],
+        "action": {
+          "title": "Do 5-4-3-2-1 once",
+          "tiny": "Name three things I can see"
+        }
+      },
+      "hi": {
+        "title": "अभी में लौटना",
+        "what": [
+          "घबराहट ज़्यादातर भविष्य में रहती है। शरीर कमरे में है, पर मन कल की मीटिंग में है, या ऐसी बातचीत में जो शायद कभी न हो।",
+          "एक ही पंक्ति चार बार पढ़ते हैं। कोई बोलता है, और आप बिना सुने सिर हिला देते हैं।"
+        ],
+        "why": [
+          "मन एक बार में इतना ही सँभाल सकता है। जब उसे कुछ असली मिलता है, जैसे कोई रंग, कोई छुअन, कोई आवाज़, तो अगले 'अगर ऐसा हुआ तो' के लिए जगह कम बचती है।",
+          "ऐसा करने के सरल तरीक़ों को ग्राउंडिंग कहते हैं। यह जादू नहीं है, और इससे वह समस्या हल नहीं होती जो सता रही है। यह लहर गुज़रने तक पकड़ने की एक रेलिंग है।",
+          "अगर घबराहट हफ़्तों तक काम, नींद या लोगों से दूर रखे, तो डॉक्टर या थेरेपिस्ट रेलिंग से ज़्यादा सहारा दे सकते हैं।"
+        ],
+        "try": [
+          "आस-पास देखें और पाँच चीज़ों के नाम लें। चार चीज़ें छुएँ। तीन आवाज़ें सुनें। दो ख़ुशबू और एक स्वाद पर ध्यान दें।",
+          "धीरे-धीरे करें। मन भटके तो उसे अगली चीज़ पर ले आएँ, जैसे किसी छोटे बच्चे का हाथ पकड़कर लाते हैं।"
+        ],
+        "action": {
+          "title": "एक बार 5-4-3-2-1 करना",
+          "tiny": "दिखने वाली तीन चीज़ों के नाम लेना"
+        }
+      }
+    }
+  }
+]

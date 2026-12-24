@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; connect-src https: http://localhost:* http://127.0.0.1:*; form-action 'none'; base-uri 'none'">
+<title>Uday moderators</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>Uday moderators</h1>
+  <nav id="nav" hidden>
+    <button data-view="queue">Queue</button>
+    <button data-view="appeals">Appeals</button>
+    <button data-view="circles">Open and pause</button>
+    <button data-view="terms">Word list</button>
+    <button data-view="audit">Log</button>
+    <button id="sign-out">Sign out</button>
+  </nav>
+</header>
+<p id="notice" role="status" aria-live="polite"></p>
+<main id="main"></main>
+<script src="config.js"></script>
+<script type="module" src="app.js"></script>
+</body>
+</html>

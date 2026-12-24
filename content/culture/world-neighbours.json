@@ -1,0 +1,344 @@
+{
+  "id": "world-neighbours",
+  "order": 2,
+  "version": 1,
+  "review_status": "draft",
+  "reviewed_by": null,
+  "contains_faith": false,
+  "title": {
+    "en": "Around the world",
+    "hi": "दुनिया भर से"
+  },
+  "about": {
+    "en": "Fables, words and skills from many places.",
+    "hi": "कई जगहों की कथाएँ, शब्द और हुनर।"
+  },
+  "items": [
+    {
+      "id": "lion-mouse",
+      "kind": "story",
+      "title": {
+        "en": "The lion and the mouse",
+        "hi": "शेर और चूहा"
+      },
+      "body": {
+        "en": [
+          "A lion caught a mouse and let it go, laughing at the idea that it could ever repay him. Later he lay tangled in a hunter's net. The mouse heard him, came, and gnawed the ropes until he was free.",
+          "No kindness is wasted, and nobody is too small to help."
+        ],
+        "hi": [
+          "एक शेर ने चूहे को पकड़ा और यह सोचकर हँसते हुए छोड़ दिया कि यह मेरा क्या भला करेगा। बाद में वह शिकारी के जाल में फँस गया। चूहे ने आवाज़ सुनी, आया, और रस्सियाँ कुतरकर उसे छुड़ा दिया।",
+          "कोई नेकी बेकार नहीं जाती, और मदद करने के लिए कोई बहुत छोटा नहीं होता।"
+        ]
+      },
+      "source": {
+        "title": "Aesop's Fables (public domain), Project Gutenberg",
+        "url": "https://www.gutenberg.org/ebooks/21"
+      }
+    },
+    {
+      "id": "tortoise",
+      "kind": "story",
+      "title": {
+        "en": "The tortoise and the hare",
+        "hi": "कछुआ और ख़रगोश"
+      },
+      "body": {
+        "en": [
+          "The hare ran far ahead, was sure of winning, and lay down to sleep. The tortoise kept walking. When the hare woke up, the tortoise was at the finish.",
+          "The tortoise did not become fast. It only kept going."
+        ],
+        "hi": [
+          "ख़रगोश बहुत आगे निकल गया, जीत पक्की मानकर सो गया। कछुआ चलता रहा। ख़रगोश जागा, तब तक कछुआ पहुँच चुका था।",
+          "कछुआ तेज़ नहीं हुआ। वह बस चलता रहा।"
+        ]
+      },
+      "source": {
+        "title": "Aesop's Fables (public domain), Project Gutenberg",
+        "url": "https://www.gutenberg.org/ebooks/21"
+      }
+    },
+    {
+      "id": "stone-soup",
+      "kind": "story",
+      "title": {
+        "en": "Stone soup",
+        "hi": "पत्थर का सूप"
+      },
+      "body": {
+        "en": [
+          "A hungry traveller set a pot of water on a fire, dropped in a stone, and said that it would make fine soup. \"It only needs a carrot,\" he told a curious neighbour. Another brought an onion, another some salt.",
+          "By evening the whole village was eating together. This tale is told across Europe, sometimes with a nail or an axe in place of the stone."
+        ],
+        "hi": [
+          "एक भूखे मुसाफ़िर ने आग पर पानी का बर्तन रखा, उसमें एक पत्थर डाला और कहा कि बढ़िया सूप बनेगा। उसने एक उत्सुक पड़ोसी से कहा, 'बस एक गाजर की कमी है।' कोई प्याज़ लाया, कोई नमक।",
+          "शाम तक पूरा गाँव साथ बैठकर खा रहा था। यह कहानी पूरे यूरोप में सुनाई जाती है, कहीं पत्थर की जगह कील होती है, कहीं कुल्हाड़ी।"
+        ]
+      },
+      "source": {
+        "title": "Wikipedia: Stone Soup",
+        "url": "https://en.wikipedia.org/wiki/Stone_Soup"
+      }
+    },
+    {
+      "id": "kintsugi",
+      "kind": "craft",
+      "title": {
+        "en": "Kintsugi, Japan",
+        "hi": "किंत्सुगी, जापान"
+      },
+      "body": {
+        "en": [
+          "When a bowl breaks, its pieces are joined with lacquer mixed or dusted with gold. The cracks are not hidden. They become part of the bowl's story."
+        ],
+        "hi": [
+          "कटोरा टूट जाए तो उसके टुकड़े ऐसे लाख से जोड़े जाते हैं जिसमें सोने का चूरा मिला या छिड़का होता है। दरारें छिपाई नहीं जातीं। वे कटोरे की कहानी का हिस्सा बन जाती हैं।"
+        ]
+      },
+      "source": {
+        "title": "Wikipedia: Kintsugi",
+        "url": "https://en.wikipedia.org/wiki/Kintsugi"
+      }
+    },
+    {
+      "id": "kimjang",
+      "kind": "food",
+      "title": {
+        "en": "Kimjang, Korea",
+        "hi": "किमजांग, कोरिया"
+      },
+      "body": {
+        "en": [
+          "In late autumn, people gather to make large amounts of kimchi and share it, so that every household has enough for the winter."
+        ],
+        "hi": [
+          "पतझड़ के आख़िर में लोग मिलकर ढेर सारी किमची बनाते और बाँटते हैं, ताकि हर घर के पास सर्दियों के लिए काफ़ी हो।"
+        ]
+      },
+      "source": {
+        "title": "UNESCO Intangible Cultural Heritage: Kimjang",
+        "url": "https://ich.unesco.org/en/RL/kimjang-making-and-sharing-kimchi-in-the-republic-of-korea-00881"
+      }
+    },
+    {
+      "id": "harp",
+      "kind": "music",
+      "title": {
+        "en": "The Irish harp",
+        "hi": "आयरलैंड की हार्प"
+      },
+      "body": {
+        "en": [
+          "The harp has been played in Ireland for more than a thousand years, and it is the country's national symbol. People describe its sound as bell-like."
+        ],
+        "hi": [
+          "आयरलैंड में हार्प एक हज़ार साल से भी ज़्यादा समय से बजाई जा रही है, और यह देश का राष्ट्रीय प्रतीक है। लोग कहते हैं कि इसकी आवाज़ घंटी जैसी है।"
+        ]
+      },
+      "source": {
+        "title": "UNESCO Intangible Cultural Heritage: Irish harping",
+        "url": "https://ich.unesco.org/en/RL/irish-harping-01461"
+      }
+    },
+    {
+      "id": "ubuntu",
+      "kind": "word",
+      "title": {
+        "en": "Ubuntu",
+        "hi": "उबुंटू"
+      },
+      "body": {
+        "en": [
+          "A word from Zulu, Xhosa and related languages of southern Africa. It means humanity, and is often explained as \"I am because we are\"."
+        ],
+        "hi": [
+          "दक्षिणी अफ़्रीका की ज़ुलू, खोसा और उनसे जुड़ी भाषाओं का शब्द। इसका मतलब है इंसानियत, और इसे अक्सर ऐसे समझाया जाता है: 'मैं हूँ, क्योंकि हम हैं'।"
+        ]
+      },
+      "source": {
+        "title": "Wikipedia: Ubuntu philosophy",
+        "url": "https://en.wikipedia.org/wiki/Ubuntu_philosophy"
+      }
+    },
+    {
+      "id": "hygge",
+      "kind": "word",
+      "title": {
+        "en": "Hygge",
+        "hi": "ह्यूगे"
+      },
+      "body": {
+        "en": [
+          "A Danish and Norwegian word for a cosy, contented feeling: warm light, a blanket, people you do not have to impress."
+        ],
+        "hi": [
+          "डेनमार्क और नॉर्वे की भाषाओं का शब्द, सुकून और अपनेपन के एहसास के लिए: हल्की रोशनी, एक कंबल, और ऐसे लोग जिनके सामने दिखावा न करना पड़े।"
+        ]
+      },
+      "source": {
+        "title": "Wikipedia: Hygge",
+        "url": "https://en.wikipedia.org/wiki/Hygge"
+      }
+    }
+  ],
+  "activities": [
+    {
+      "id": "share-food",
+      "title": {
+        "en": "Share something you cooked",
+        "hi": "अपना बनाया कुछ किसी के साथ बाँटना"
+      }
+    },
+    {
+      "id": "new-song",
+      "title": {
+        "en": "Listen to one song from another country",
+        "hi": "किसी और देश का एक गाना सुनना"
+      }
+    },
+    {
+      "id": "ask-word",
+      "title": {
+        "en": "Learn one word from someone's mother tongue",
+        "hi": "किसी की मातृभाषा का एक शब्द सीखना"
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q-kintsugi",
+      "item": "kintsugi",
+      "question": {
+        "en": "What does kintsugi do with a broken bowl?",
+        "hi": "किंत्सुगी में टूटे कटोरे का क्या किया जाता है?"
+      },
+      "options": [
+        {
+          "en": "Joins it and lets the cracks show",
+          "hi": "जोड़ते हैं और दरारें दिखने देते हैं"
+        },
+        {
+          "en": "Buries it in the garden",
+          "hi": "बगीचे में गाड़ देते हैं"
+        },
+        {
+          "en": "Grinds it into paint",
+          "hi": "पीसकर रंग बनाते हैं"
+        }
+      ],
+      "answer": 0,
+      "why": {
+        "en": "The pieces are joined with lacquer and gold.",
+        "hi": "टुकड़े लाख और सोने से जोड़े जाते हैं।"
+      }
+    },
+    {
+      "id": "q-ubuntu",
+      "item": "ubuntu",
+      "question": {
+        "en": "How is \"ubuntu\" often explained?",
+        "hi": "'उबुंटू' को अक्सर कैसे समझाया जाता है?"
+      },
+      "options": [
+        {
+          "en": "I am because we are",
+          "hi": "मैं हूँ, क्योंकि हम हैं"
+        },
+        {
+          "en": "Early to bed",
+          "hi": "जल्दी सोना"
+        },
+        {
+          "en": "Every coin counts",
+          "hi": "हर सिक्का क़ीमती है"
+        }
+      ],
+      "answer": 0,
+      "why": {
+        "en": "It speaks of how people are bound to each other.",
+        "hi": "यह लोगों के आपसी जुड़ाव की बात करता है।"
+      }
+    },
+    {
+      "id": "q-mouse",
+      "item": "lion-mouse",
+      "question": {
+        "en": "How did the mouse help the lion?",
+        "hi": "चूहे ने शेर की मदद कैसे की?"
+      },
+      "options": [
+        {
+          "en": "It gnawed through the net",
+          "hi": "जाल कुतरकर"
+        },
+        {
+          "en": "It brought food",
+          "hi": "खाना लाकर"
+        },
+        {
+          "en": "It woke him up",
+          "hi": "उसे जगाकर"
+        }
+      ],
+      "answer": 0,
+      "why": {
+        "en": "A small friend was the right friend.",
+        "hi": "छोटा दोस्त ही सही दोस्त निकला।"
+      }
+    },
+    {
+      "id": "q-kimjang",
+      "item": "kimjang",
+      "question": {
+        "en": "What do people make together during Kimjang?",
+        "hi": "किमजांग में लोग मिलकर क्या बनाते हैं?"
+      },
+      "options": [
+        {
+          "en": "Kimchi for the winter",
+          "hi": "सर्दियों के लिए किमची"
+        },
+        {
+          "en": "Paper lanterns",
+          "hi": "काग़ज़ की लालटेन"
+        },
+        {
+          "en": "Fishing nets",
+          "hi": "मछली के जाल"
+        }
+      ],
+      "answer": 0,
+      "why": {
+        "en": "It is shared so that every home has enough.",
+        "hi": "इसे बाँटा जाता है ताकि हर घर के पास काफ़ी हो।"
+      }
+    },
+    {
+      "id": "q-soup",
+      "item": "stone-soup",
+      "question": {
+        "en": "What turned the stone into soup?",
+        "hi": "पत्थर से सूप कैसे बना?"
+      },
+      "options": [
+        {
+          "en": "Everyone adding a little",
+          "hi": "सबके थोड़ा-थोड़ा डालने से"
+        },
+        {
+          "en": "A magic spell",
+          "hi": "जादू से"
+        },
+        {
+          "en": "Boiling it for a week",
+          "hi": "हफ़्ते भर उबालने से"
+        }
+      ],
+      "answer": 0,
+      "why": {
+        "en": "Each neighbour brought one thing.",
+        "hi": "हर पड़ोसी एक-एक चीज़ लाया।"
+      }
+    }
+  ]
+}

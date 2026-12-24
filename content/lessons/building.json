@@ -1,0 +1,295 @@
+[
+  {
+    "id": "building-1",
+    "path": "building",
+    "order": 1,
+    "minutes": 2,
+    "version": 1,
+    "review_status": "draft",
+    "reviewed_by": null,
+    "sources": [
+      {
+        "title": "Sheldon & Elliot (1999), Goal striving, need satisfaction and well-being, Journal of Personality and Social Psychology",
+        "url": "https://doi.org/10.1037/0022-3514.76.3.482"
+      }
+    ],
+    "text": {
+      "en": {
+        "title": "What matters to you",
+        "what": [
+          "It is easy to chase goals that belong to someone else: a parent, a neighbour, a stranger online. You work hard, arrive, and wonder why it feels empty.",
+          "Feeling stuck is sometimes a sign that you are on a road you did not choose."
+        ],
+        "why": [
+          "Values are directions, not destinations. \"Being a caring friend\" is never finished, but you can walk that way today.",
+          "A study that followed people through their goals found that those whose goals fitted their own interests and values tended to put in more effort, and gained more well-being when they reached them.",
+          "You do not need a grand purpose. Two or three words that feel true are enough to choose the next step by."
+        ],
+        "try": [
+          "Think of a day in your life you would gladly live again. What were you doing, and with whom? What does it say about what matters to you?",
+          "Write three words. Then pick one, and do one thing today that points that way."
+        ],
+        "action": {
+          "title": "Write three words that matter to me",
+          "tiny": "Write one word that matters to me"
+        }
+      },
+      "hi": {
+        "title": "आपके लिए क्या मायने रखता है",
+        "what": [
+          "ऐसे लक्ष्यों के पीछे भागना आसान है जो किसी और के हैं: माता-पिता के, पड़ोसी के, इंटरनेट पर किसी अजनबी के। मेहनत करके पहुँचते हैं, और सोचते हैं कि ख़ाली-सा क्यों लग रहा है।",
+          "अटका हुआ महसूस करना कभी-कभी इशारा होता है कि यह रास्ता आपने नहीं चुना था।"
+        ],
+        "why": [
+          "मूल्य दिशा होते हैं, मंज़िल नहीं। 'ख़याल रखने वाला दोस्त होना' कभी पूरा नहीं होता, पर आज उस ओर चल सकते हैं।",
+          "एक अध्ययन में लोगों को उनके लक्ष्यों के दौरान देखा गया। जिनके लक्ष्य उनकी अपनी रुचि और मूल्यों से मेल खाते थे, उन्होंने ज़्यादा मेहनत की, और लक्ष्य पाने पर उन्हें ज़्यादा अच्छा लगा।",
+          "किसी महान उद्देश्य की ज़रूरत नहीं। दो-तीन सच्चे लगने वाले शब्द अगला क़दम चुनने के लिए काफ़ी हैं।"
+        ],
+        "try": [
+          "अपने जीवन का एक दिन सोचें जिसे आप ख़ुशी से दोबारा जीना चाहेंगे। आप क्या कर रहे थे, और किसके साथ? इससे क्या पता चलता है कि आपके लिए क्या मायने रखता है?",
+          "तीन शब्द लिखें। फिर एक चुनें, और आज उस दिशा में एक काम करें।"
+        ],
+        "action": {
+          "title": "तीन शब्द लिखना जो मेरे लिए मायने रखते हैं",
+          "tiny": "एक शब्द लिखना जो मेरे लिए मायने रखता है"
+        }
+      }
+    }
+  },
+  {
+    "id": "building-2",
+    "path": "building",
+    "order": 2,
+    "minutes": 2,
+    "version": 1,
+    "review_status": "draft",
+    "reviewed_by": null,
+    "sources": [
+      {
+        "title": "Wood & Neal (2007), A new look at habits and the habit-goal interface, Psychological Review",
+        "url": "https://doi.org/10.1037/0033-295X.114.4.843"
+      }
+    ],
+    "text": {
+      "en": {
+        "title": "Become it by doing it",
+        "what": [
+          "We often say: I am not a morning person, I am not a reader, I am not disciplined. The sentence sounds like a fact. Mostly it describes what we have done lately.",
+          "And what we do can change, a little at a time."
+        ],
+        "why": [
+          "Instead of \"I want to run a marathon\", try \"I am someone who moves every day\". A walk around the block then already fits who you are becoming.",
+          "Habits grow when the same small act follows the same cue again and again. After a while the cue does much of the work, and you need less effort to begin.",
+          "So the size matters less than the repeating. One page after tea, every day, does more than fifty pages once."
+        ],
+        "try": [
+          "Finish this sentence: \"I am becoming someone who...\" Then choose the smallest act that such a person would do.",
+          "Tie it to something you already do each day: after brushing my teeth, after tea, when I sit on the bus."
+        ],
+        "action": {
+          "title": "Do one tiny act after something I already do",
+          "tiny": "Finish the sentence: I am becoming..."
+        }
+      },
+      "hi": {
+        "title": "करते-करते बनना",
+        "what": [
+          "हम अक्सर कहते हैं: मैं सुबह उठने वालों में नहीं, मैं पढ़ने वालों में नहीं, मुझमें अनुशासन नहीं। यह वाक्य सच जैसा लगता है। ज़्यादातर यह बस बताता है कि हम पिछले दिनों क्या करते रहे हैं।",
+          "और जो हम करते हैं, वह थोड़ा-थोड़ा करके बदल सकता है।"
+        ],
+        "why": [
+          "'मुझे मैराथन दौड़नी है' की जगह कहकर देखें 'मैं वह इंसान हूँ जो रोज़ थोड़ा चलता है'। तब गली का एक चक्कर भी उस इंसान से मेल खाता है जो आप बन रहे हैं।",
+          "आदत तब बनती है जब एक ही छोटा काम एक ही इशारे के बाद बार-बार हो। कुछ समय बाद इशारा ही बहुत-सा काम कर देता है, और शुरू करने में कम ज़ोर लगता है।",
+          "इसलिए काम कितना बड़ा है, इससे ज़्यादा यह मायने रखता है कि वह दोहराया जाए। चाय के बाद रोज़ एक पन्ना, एक बार के पचास पन्नों से ज़्यादा काम आता है।"
+        ],
+        "try": [
+          "यह वाक्य पूरा करें: 'मैं ऐसा इंसान बन रहा/रही हूँ जो...' फिर सबसे छोटा काम चुनें जो वैसा इंसान करता।",
+          "उसे किसी ऐसी चीज़ से जोड़ें जो आप रोज़ करते हैं: दाँत माँजने के बाद, चाय के बाद, बस में बैठते ही।"
+        ],
+        "action": {
+          "title": "रोज़ के किसी काम के बाद एक नन्हा काम करना",
+          "tiny": "वाक्य पूरा करना: मैं बन रहा/रही हूँ..."
+        }
+      }
+    }
+  },
+  {
+    "id": "building-3",
+    "path": "building",
+    "order": 3,
+    "minutes": 2,
+    "version": 1,
+    "review_status": "draft",
+    "reviewed_by": null,
+    "sources": [
+      {
+        "title": "Breines & Chen (2012), Self-compassion increases self-improvement motivation, Personality and Social Psychology Bulletin",
+        "url": "https://doi.org/10.1177/0146167212445599"
+      }
+    ],
+    "text": {
+      "en": {
+        "title": "Discipline with kindness",
+        "what": [
+          "Many of us learned that we must be hard on ourselves to get anywhere. So when a day goes wrong, we start shouting inside.",
+          "Notice what happens next. Usually we do not work better. We hide."
+        ],
+        "why": [
+          "Harsh words from inside work like harsh words from outside. They make us want to avoid the whole subject.",
+          "In a set of experiments, people who were encouraged to look at a mistake with kindness and understanding spent more time studying for the next test, and were more motivated to change, than those who were not.",
+          "Kindness does not mean dropping the plan. It means saying: that was hard, it happens to people, what is the next small step?"
+        ],
+        "try": [
+          "Recall something that went wrong this week. Write what you said to yourself. Now write what a steady, kind teacher would say. They would be honest, and on your side.",
+          "Do the next small step that the teacher suggests."
+        ],
+        "action": {
+          "title": "Write what a kind teacher would tell me",
+          "tiny": "Say: that was hard, what is next?"
+        }
+      },
+      "hi": {
+        "title": "नरमी के साथ अनुशासन",
+        "what": [
+          "हममें से कई लोगों ने सीखा है कि आगे बढ़ने के लिए ख़ुद पर सख़्ती ज़रूरी है। इसलिए दिन बिगड़े तो अंदर ही अंदर डाँट शुरू हो जाती है।",
+          "देखें कि उसके बाद क्या होता है। अक्सर हम बेहतर काम नहीं करते। हम छिपने लगते हैं।"
+        ],
+        "why": [
+          "अंदर के कठोर शब्द बाहर के कठोर शब्दों जैसा ही असर करते हैं। उनसे उस पूरी बात से ही बचने का मन करता है।",
+          "कुछ प्रयोगों में, जिन लोगों को अपनी ग़लती को नरमी और समझ से देखने को कहा गया, उन्होंने अगली परीक्षा के लिए ज़्यादा देर पढ़ाई की, और उनमें बदलने की इच्छा भी ज़्यादा दिखी।",
+          "नरमी का मतलब योजना छोड़ देना नहीं है। इसका मतलब है कहना: यह मुश्किल था, ऐसा लोगों के साथ होता है, अगला छोटा क़दम क्या है?"
+        ],
+        "try": [
+          "इस हफ़्ते की कोई बात याद करें जो ठीक नहीं हुई। लिखें कि आपने ख़ुद से क्या कहा। अब लिखें कि एक धैर्यवान, नरम शिक्षक क्या कहता। वह सच कहता, और आपकी तरफ़ होता।",
+          "वह शिक्षक जो अगला छोटा क़दम बताए, उसे करें।"
+        ],
+        "action": {
+          "title": "लिखना कि एक नरम शिक्षक मुझसे क्या कहता",
+          "tiny": "कहना: यह मुश्किल था, अब आगे क्या?"
+        }
+      }
+    }
+  },
+  {
+    "id": "building-4",
+    "path": "building",
+    "order": 4,
+    "minutes": 2,
+    "version": 1,
+    "review_status": "draft",
+    "reviewed_by": null,
+    "sources": [
+      {
+        "title": "Locke & Latham (2002), Building a practically useful theory of goal setting, American Psychologist",
+        "url": "https://doi.org/10.1037/0003-066X.57.9.705"
+      }
+    ],
+    "text": {
+      "en": {
+        "title": "From a year to a day",
+        "what": [
+          "\"This year I will change my life\" feels wonderful on the first evening. By the third week it is hard to say what you should be doing on a Tuesday.",
+          "Big wishes need small roads."
+        ],
+        "why": [
+          "Decades of research on goals suggest that clear, specific goals guide effort better than \"do my best\", as long as you accept the goal and have what you need to reach it.",
+          "A year is too far away to act on. A month is close enough to picture. A day is where things happen. When you can see how today's walk belongs to this year's hope, the walk means more.",
+          "Plans will bend. Illness, family and work will come. Changing a plan is part of planning."
+        ],
+        "try": [
+          "Take one hope for this year. Ask: what would I see at the end of this month if it were moving? Then ask: what is one thing for today that takes less than ten minutes?",
+          "Put them in your Plan, so that you can see the chain."
+        ],
+        "action": {
+          "title": "Write one step for this month and one for today",
+          "tiny": "Write one step for today"
+        }
+      },
+      "hi": {
+        "title": "साल से दिन तक",
+        "what": [
+          "'इस साल मैं अपनी ज़िंदगी बदल दूँगा' पहली शाम बहुत अच्छा लगता है। तीसरे हफ़्ते तक यह बताना मुश्किल होता है कि मंगलवार को करना क्या है।",
+          "बड़ी इच्छाओं को छोटे रास्ते चाहिए।"
+        ],
+        "why": [
+          "लक्ष्यों पर दशकों का शोध बताता है कि साफ़ और ठोस लक्ष्य 'पूरी कोशिश करूँगा' से बेहतर दिशा देते हैं, बशर्ते लक्ष्य आपको मंज़ूर हो और उस तक पहुँचने के साधन हों।",
+          "साल इतना दूर है कि उस पर काम नहीं हो सकता। महीना इतना पास है कि सोचा जा सके। और दिन वह जगह है जहाँ काम होता है। जब दिखता है कि आज की सैर इस साल की उम्मीद से जुड़ी है, तो सैर के मायने बढ़ जाते हैं।",
+          "योजनाएँ मुड़ेंगी। बीमारी, परिवार और काम आएँगे। योजना बदलना भी योजना बनाने का हिस्सा है।"
+        ],
+        "try": [
+          "इस साल की एक उम्मीद लें। पूछें: अगर यह आगे बढ़ रही हो तो इस महीने के अंत में मुझे क्या दिखेगा? फिर पूछें: आज की एक चीज़ क्या है जिसमें दस मिनट से कम लगें?",
+          "इन्हें अपनी योजना में लिखें, ताकि पूरी कड़ी दिख सके।"
+        ],
+        "action": {
+          "title": "एक क़दम इस महीने का और एक आज का लिखना",
+          "tiny": "आज का एक क़दम लिखना"
+        }
+      }
+    }
+  },
+  {
+    "id": "building-5",
+    "path": "building",
+    "order": 5,
+    "minutes": 2,
+    "version": 1,
+    "review_status": "draft",
+    "reviewed_by": null,
+    "sources": [
+      {
+        "title": "Locke & Latham (2002), Building a practically useful theory of goal setting, American Psychologist",
+        "url": "https://doi.org/10.1037/0003-066X.57.9.705"
+      },
+      {
+        "title": "Breines & Chen (2012), Self-compassion increases self-improvement motivation, Personality and Social Psychology Bulletin",
+        "url": "https://doi.org/10.1177/0146167212445599"
+      },
+      {
+        "title": "Wood & Neal (2007), A new look at habits and the habit-goal interface, Psychological Review",
+        "url": "https://doi.org/10.1037/0033-295X.114.4.843"
+      }
+    ],
+    "text": {
+      "en": {
+        "title": "When the plan breaks",
+        "what": [
+          "Sooner or later you miss a day. Then two. The plan looks at you from the wall, and you stop looking back.",
+          "Most plans end here. Not because of the missed days, but because of what we tell ourselves about them."
+        ],
+        "why": [
+          "A missed day takes away one day. It does not erase the others. In this app you will never see a counter go back to zero, for that reason.",
+          "Long gaps often mean that the step was too big, came at the wrong time, or no longer matters to you. That is useful to know, and none of it is a verdict on you.",
+          "Coming back is a skill, and you get better at it each time you do it."
+        ],
+        "try": [
+          "Look at one thing you have let slip. Choose: shrink it, move it to another time of day, or let it go with thanks.",
+          "If you keep it, do the tiny version today. Then you are back. There is nothing to make up for."
+        ],
+        "action": {
+          "title": "Shrink, move or let go of one thing",
+          "tiny": "Do the tiny version of one thing"
+        }
+      },
+      "hi": {
+        "title": "जब योजना टूट जाए",
+        "what": [
+          "देर-सवेर एक दिन छूटता है। फिर दो। योजना दीवार से देखती रहती है, और हम उसकी ओर देखना छोड़ देते हैं।",
+          "ज़्यादातर योजनाएँ यहीं ख़त्म होती हैं। छूटे दिनों की वजह से नहीं, बल्कि उस बात से जो हम उनके बारे में ख़ुद से कहते हैं।"
+        ],
+        "why": [
+          "छूटा हुआ दिन बस एक दिन ले जाता है। बाक़ी दिन नहीं मिटाता। इसीलिए इस ऐप में आप कभी कोई गिनती शून्य पर लौटती नहीं देखेंगे।",
+          "लंबा अंतर अक्सर बताता है कि क़दम बहुत बड़ा था, समय ग़लत था, या अब वह बात आपके लिए मायने नहीं रखती। यह जानना काम का है, और इनमें से कुछ भी आप पर कोई फ़ैसला नहीं है।",
+          "लौटना एक हुनर है, और हर बार लौटने से यह निखरता है।"
+        ],
+        "try": [
+          "एक चीज़ देखें जो छूट गई है। चुनें: उसे छोटा करें, दिन के किसी और समय पर रखें, या धन्यवाद कहकर जाने दें।",
+          "अगर रखना है, तो आज उसका नन्हा रूप करें। बस, आप लौट आए। कुछ भी चुकाना बाक़ी नहीं है।"
+        ],
+        "action": {
+          "title": "एक चीज़ को छोटा करना, बदलना या जाने देना",
+          "tiny": "एक चीज़ का नन्हा रूप करना"
+        }
+      }
+    }
+  }
+]

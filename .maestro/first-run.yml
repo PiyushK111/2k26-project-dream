@@ -1,0 +1,33 @@
+# A new person: from opening the app to one finished action. Goal: under 3 minutes.
+appId: com.uday.app
+---
+- launchApp:
+    clearState: true
+- tapOn: 'English'
+- tapOn:
+    id: 'onboarding-begin'
+- tapOn:
+    id: 'age-yes'
+- repeat:
+    times: 4
+    commands:
+      - scrollUntilVisible:
+          element:
+            id: 'onboarding-skip'
+      - tapOn:
+          id: 'onboarding-skip'
+- tapOn:
+    id: 'breathe-skip'
+- scrollUntilVisible:
+    element:
+      id: 'starter-water'
+- tapOn:
+    id: 'starter-water'
+- scrollUntilVisible:
+    element:
+      id: 'do-.*'
+- tapOn:
+    id: 'do-.*'
+- scrollUntilVisible:
+    element:
+      id: 'undo-.*'

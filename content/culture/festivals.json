@@ -1,0 +1,378 @@
+{
+  "id": "festivals",
+  "order": 3,
+  "version": 1,
+  "review_status": "draft",
+  "reviewed_by": null,
+  "contains_faith": true,
+  "title": {
+    "en": "Festivals of many traditions",
+    "hi": "कई परंपराओं के त्योहार"
+  },
+  "about": {
+    "en": "Religious and seasonal festivals, in alphabetical order. None comes before another.",
+    "hi": "धार्मिक और मौसमी त्योहार, अंग्रेज़ी वर्णमाला के क्रम में। कोई किसी से ऊपर नहीं।"
+  },
+  "items": [
+    {
+      "id": "christmas",
+      "kind": "festival",
+      "title": {
+        "en": "Christmas",
+        "hi": "क्रिसमस"
+      },
+      "body": {
+        "en": [
+          "Christians remember the birth of Jesus, most of them on 25 December. Families gather, churches hold services, and people give gifts. In many countries, others join in too."
+        ],
+        "hi": [
+          "ईसाई लोग ईसा मसीह के जन्म को याद करते हैं, ज़्यादातर 25 दिसंबर को। परिवार इकट्ठा होते हैं, गिरजाघरों में प्रार्थना होती है, और लोग तोहफ़े देते हैं। कई देशों में दूसरे लोग भी शामिल होते हैं।"
+        ]
+      },
+      "source": {
+        "title": "Wikipedia: Christmas",
+        "url": "https://en.wikipedia.org/wiki/Christmas"
+      }
+    },
+    {
+      "id": "diwali",
+      "kind": "festival",
+      "title": {
+        "en": "Diwali",
+        "hi": "दिवाली"
+      },
+      "body": {
+        "en": [
+          "Hindus light lamps in October or November to welcome light over darkness. Jains and Sikhs keep the day as well, each with their own meaning. Homes are cleaned, and sweets go from door to door."
+        ],
+        "hi": [
+          "अक्टूबर या नवंबर में हिंदू दीये जलाकर अँधेरे पर रोशनी का स्वागत करते हैं। जैन और सिख भी यह दिन अपने-अपने अर्थ के साथ मनाते हैं। घरों की सफ़ाई होती है, और मिठाइयाँ घर-घर जाती हैं।"
+        ]
+      },
+      "source": {
+        "title": "Wikipedia: Diwali",
+        "url": "https://en.wikipedia.org/wiki/Diwali"
+      }
+    },
+    {
+      "id": "eid",
+      "kind": "festival",
+      "title": {
+        "en": "Eid al-Fitr",
+        "hi": "ईद-उल-फ़ित्र"
+      },
+      "body": {
+        "en": [
+          "Muslims mark the end of Ramadan, a month of fasting from dawn to sunset. The day begins with a shared prayer, followed by visits, gifts and meals."
+        ],
+        "hi": [
+          "मुसलमान रमज़ान के पूरे होने पर ईद मनाते हैं, जो सुबह से सूर्यास्त तक रोज़े रखने का महीना है। दिन की शुरुआत साझा नमाज़ से होती है, फिर मिलना-जुलना, तोहफ़े और दावतें।"
+        ]
+      },
+      "source": {
+        "title": "Wikipedia: Eid al-Fitr",
+        "url": "https://en.wikipedia.org/wiki/Eid_al-Fitr"
+      }
+    },
+    {
+      "id": "gurpurab",
+      "kind": "festival",
+      "title": {
+        "en": "Guru Nanak Gurpurab",
+        "hi": "गुरु नानक गुरपुरब"
+      },
+      "body": {
+        "en": [
+          "Sikhs celebrate the birth of Guru Nanak, the first Sikh Guru. It is one of the most sacred days in Sikhism."
+        ],
+        "hi": [
+          "सिख पहले सिख गुरु, गुरु नानक का जन्मदिन मनाते हैं। यह सिख धर्म के सबसे पवित्र दिनों में से है।"
+        ]
+      },
+      "source": {
+        "title": "Wikipedia: Guru Nanak Gurpurab",
+        "url": "https://en.wikipedia.org/wiki/Guru_Nanak_Gurpurab"
+      }
+    },
+    {
+      "id": "hanukkah",
+      "kind": "festival",
+      "title": {
+        "en": "Hanukkah",
+        "hi": "हनुक्का"
+      },
+      "body": {
+        "en": [
+          "For eight days, Jewish people remember the rededication of the Temple in Jerusalem more than two thousand years ago."
+        ],
+        "hi": [
+          "यहूदी लोग आठ दिन तक दो हज़ार साल से भी पहले यरूशलम के मंदिर के दोबारा समर्पण को याद करते हैं।"
+        ]
+      },
+      "source": {
+        "title": "Wikipedia: Hanukkah",
+        "url": "https://en.wikipedia.org/wiki/Hanukkah"
+      }
+    },
+    {
+      "id": "losar",
+      "kind": "festival",
+      "title": {
+        "en": "Losar",
+        "hi": "लोसर"
+      },
+      "body": {
+        "en": [
+          "The Tibetan new year, usually in February or March. It is kept in Tibet, Bhutan and Nepal, and in parts of India such as Ladakh, Sikkim and Arunachal Pradesh, on dates that differ from place to place."
+        ],
+        "hi": [
+          "तिब्बती नया साल, आम तौर पर फ़रवरी या मार्च में। यह तिब्बत, भूटान और नेपाल में, और भारत में लद्दाख, सिक्किम और अरुणाचल प्रदेश जैसी जगहों पर मनाया जाता है। तारीख़ें जगह के हिसाब से बदलती हैं।"
+        ]
+      },
+      "source": {
+        "title": "Wikipedia: Losar",
+        "url": "https://en.wikipedia.org/wiki/Losar"
+      }
+    },
+    {
+      "id": "nowruz",
+      "kind": "festival",
+      "title": {
+        "en": "Nowruz",
+        "hi": "नवरोज़"
+      },
+      "body": {
+        "en": [
+          "\"New day\": the start of the year at the spring equinox, around 21 March. Its roots lie in Zoroastrianism, and people of many faiths across Asia have celebrated it for over three thousand years."
+        ],
+        "hi": [
+          "'नया दिन': वसंत में दिन-रात बराबर होने पर, 21 मार्च के आस-पास साल की शुरुआत। इसकी जड़ें पारसी (ज़रथुश्ती) धर्म में हैं, और एशिया के कई धर्मों के लोग इसे तीन हज़ार साल से ज़्यादा समय से मनाते आए हैं।"
+        ]
+      },
+      "source": {
+        "title": "Wikipedia: Nowruz",
+        "url": "https://en.wikipedia.org/wiki/Nowruz"
+      }
+    },
+    {
+      "id": "onam",
+      "kind": "festival",
+      "title": {
+        "en": "Onam",
+        "hi": "ओणम"
+      },
+      "body": {
+        "en": [
+          "Kerala's harvest festival, in August or September. The old story says that the generous king Mahabali comes home once a year to see his people. Malayalis of every faith take part."
+        ],
+        "hi": [
+          "केरल का फ़सल का त्योहार, अगस्त या सितंबर में। पुरानी कथा कहती है कि दयालु राजा महाबली साल में एक बार अपने लोगों से मिलने घर आते हैं। हर धर्म के मलयाली इसमें शामिल होते हैं।"
+        ]
+      },
+      "source": {
+        "title": "Wikipedia: Onam",
+        "url": "https://en.wikipedia.org/wiki/Onam"
+      }
+    },
+    {
+      "id": "paryushan",
+      "kind": "festival",
+      "title": {
+        "en": "Paryushana",
+        "hi": "पर्युषण"
+      },
+      "body": {
+        "en": [
+          "For Jains, days of fasting, prayer and reflection, between August and October. For many it lasts eight days and closes with a day on which people ask one another for forgiveness."
+        ],
+        "hi": [
+          "जैन समुदाय के लिए उपवास, प्रार्थना और आत्मचिंतन के दिन, अगस्त से अक्टूबर के बीच। कई लोगों के लिए यह आठ दिन चलता है और उस दिन पूरा होता है जब लोग एक-दूसरे से क्षमा माँगते हैं।"
+        ]
+      },
+      "source": {
+        "title": "Wikipedia: Paryushana",
+        "url": "https://en.wikipedia.org/wiki/Paryushana"
+      }
+    },
+    {
+      "id": "vesak",
+      "kind": "festival",
+      "title": {
+        "en": "Vesak",
+        "hi": "बुद्ध पूर्णिमा (वेसाक)"
+      },
+      "body": {
+        "en": [
+          "Many Buddhists remember the birth, the awakening and the passing of the Buddha on this day. In India it is often called Buddha Purnima."
+        ],
+        "hi": [
+          "इस दिन कई बौद्ध लोग बुद्ध के जन्म, ज्ञान-प्राप्ति और महापरिनिर्वाण को याद करते हैं। भारत में इसे अक्सर बुद्ध पूर्णिमा कहते हैं।"
+        ]
+      },
+      "source": {
+        "title": "Wikipedia: Vesak",
+        "url": "https://en.wikipedia.org/wiki/Vesak"
+      }
+    }
+  ],
+  "activities": [
+    {
+      "id": "greet",
+      "title": {
+        "en": "Send a festival greeting to someone from another tradition",
+        "hi": "किसी और परंपरा के व्यक्ति को त्योहार की बधाई भेजना"
+      }
+    },
+    {
+      "id": "ask-festival",
+      "title": {
+        "en": "Ask someone how they celebrated as a child",
+        "hi": "किसी से पूछना कि बचपन में त्योहार कैसे मनाते थे"
+      }
+    },
+    {
+      "id": "festival-dish",
+      "title": {
+        "en": "Make one dish from a festival you love",
+        "hi": "अपने प्रिय त्योहार का एक पकवान बनाना"
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q-onam",
+      "item": "onam",
+      "question": {
+        "en": "In Onam's story, who comes home once a year?",
+        "hi": "ओणम की कथा में साल में एक बार कौन घर आता है?"
+      },
+      "options": [
+        {
+          "en": "King Mahabali",
+          "hi": "राजा महाबली"
+        },
+        {
+          "en": "A lost sailor",
+          "hi": "एक खोया हुआ नाविक"
+        },
+        {
+          "en": "The first swallow",
+          "hi": "पहली अबाबील"
+        }
+      ],
+      "answer": 0,
+      "why": {
+        "en": "His people welcome him.",
+        "hi": "उनके लोग उनका स्वागत करते हैं।"
+      }
+    },
+    {
+      "id": "q-nowruz",
+      "item": "nowruz",
+      "question": {
+        "en": "What does \"Nowruz\" mean?",
+        "hi": "'नवरोज़' का मतलब क्या है?"
+      },
+      "options": [
+        {
+          "en": "New day",
+          "hi": "नया दिन"
+        },
+        {
+          "en": "Long night",
+          "hi": "लंबी रात"
+        },
+        {
+          "en": "Red flower",
+          "hi": "लाल फूल"
+        }
+      ],
+      "answer": 0,
+      "why": {
+        "en": "It begins the year at the spring equinox.",
+        "hi": "यह वसंत में साल की शुरुआत है।"
+      }
+    },
+    {
+      "id": "q-eid",
+      "item": "eid",
+      "question": {
+        "en": "Eid al-Fitr comes at the end of which month?",
+        "hi": "ईद-उल-फ़ित्र किस महीने के पूरे होने पर आती है?"
+      },
+      "options": [
+        {
+          "en": "Ramadan",
+          "hi": "रमज़ान"
+        },
+        {
+          "en": "Muharram",
+          "hi": "मुहर्रम"
+        },
+        {
+          "en": "Rajab",
+          "hi": "रजब"
+        }
+      ],
+      "answer": 0,
+      "why": {
+        "en": "It follows a month of fasting.",
+        "hi": "यह रोज़ों के महीने के बाद आती है।"
+      }
+    },
+    {
+      "id": "q-hanukkah",
+      "item": "hanukkah",
+      "question": {
+        "en": "How many days does Hanukkah last?",
+        "hi": "हनुक्का कितने दिन चलता है?"
+      },
+      "options": [
+        {
+          "en": "Eight",
+          "hi": "आठ"
+        },
+        {
+          "en": "Three",
+          "hi": "तीन"
+        },
+        {
+          "en": "Twenty",
+          "hi": "बीस"
+        }
+      ],
+      "answer": 0,
+      "why": {
+        "en": "It is an eight-day festival.",
+        "hi": "यह आठ दिन का त्योहार है।"
+      }
+    },
+    {
+      "id": "q-paryushan",
+      "item": "paryushan",
+      "question": {
+        "en": "What do people ask of each other as Paryushana closes?",
+        "hi": "पर्युषण पूरा होने पर लोग एक-दूसरे से क्या माँगते हैं?"
+      },
+      "options": [
+        {
+          "en": "Forgiveness",
+          "hi": "क्षमा"
+        },
+        {
+          "en": "A song",
+          "hi": "एक गीत"
+        },
+        {
+          "en": "New clothes",
+          "hi": "नए कपड़े"
+        }
+      ],
+      "answer": 0,
+      "why": {
+        "en": "It is a day for making peace.",
+        "hi": "यह सुलह का दिन है।"
+      }
+    }
+  ]
+}

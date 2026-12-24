@@ -1,0 +1,311 @@
+[
+  {
+    "id": "addiction-1",
+    "path": "addiction",
+    "order": 1,
+    "minutes": 2,
+    "version": 1,
+    "review_status": "draft",
+    "reviewed_by": null,
+    "sources": [
+      {
+        "title": "NHS, Addiction: what is it?",
+        "url": "https://www.nhs.uk/live-well/addiction-support/addiction-what-is-it/"
+      },
+      {
+        "title": "National Institute on Drug Abuse, Drugs and the brain",
+        "url": "https://nida.nih.gov/publications/drugs-brains-behavior-science-addiction/drugs-brain"
+      }
+    ],
+    "text": {
+      "en": {
+        "title": "Why stopping is hard",
+        "what": [
+          "You have promised yourself before. Perhaps many times. Then a certain hour comes, and your hand moves almost by itself.",
+          "Afterwards you may ask: what is wrong with me?"
+        ],
+        "why": [
+          "The NHS describes addiction as not having control over doing, taking or using something to the point where it could be harmful to you. It can be about alcohol, tobacco or drugs, and also gambling, work or the internet.",
+          "Things that give fast relief or pleasure teach the brain to want them again. With some substances the brain also adapts, so that you need more, and feel unwell without it. Willpower alone is then a weak tool.",
+          "Shame often makes it worse, because the habit is also the quickest way to stop feeling ashamed. Understanding it is a better place to start.",
+          "If you use alcohol, benzodiazepines, opioids or other drugs regularly, do not stop suddenly on your own. It can be dangerous. Speak to a doctor first."
+        ],
+        "try": [
+          "Write down one thing the habit gives you: rest, courage, company, quiet. Be honest, no one else will read it.",
+          "That need is real. Later you can look for another way to meet it."
+        ],
+        "action": {
+          "title": "Write what the habit gives me",
+          "tiny": "Think of one thing the habit gives me"
+        }
+      },
+      "hi": {
+        "title": "छोड़ना मुश्किल क्यों है",
+        "what": [
+          "आपने ख़ुद से पहले भी वादा किया है। शायद कई बार। फिर एक ख़ास घड़ी आती है, और हाथ मानो अपने आप बढ़ जाता है।",
+          "बाद में शायद आप पूछते हैं: मुझमें क्या ख़राबी है?"
+        ],
+        "why": [
+          "NHS के अनुसार लत का मतलब है किसी चीज़ को करने, लेने या इस्तेमाल करने पर क़ाबू न रहना, इस हद तक कि उससे आपको नुकसान हो सकता हो। यह शराब, तंबाकू या नशे की हो सकती है, और जुए, काम या इंटरनेट की भी।",
+          "जो चीज़ें जल्दी राहत या मज़ा देती हैं, वे दिमाग़ को उन्हें फिर चाहना सिखाती हैं। कुछ नशों में दिमाग़ ढल भी जाता है, इसलिए ज़्यादा की ज़रूरत पड़ती है और न मिलने पर तबीयत बिगड़ती है। तब सिर्फ़ इच्छाशक्ति कमज़ोर औज़ार है।",
+          "शर्म अक्सर इसे और बढ़ाती है, क्योंकि शर्म से भागने का सबसे तेज़ रास्ता वही आदत होती है। इसे समझना शुरुआत की बेहतर जगह है।",
+          "अगर आप शराब, बेंज़ोडायज़ेपीन, ओपिओइड या दूसरे नशे नियमित लेते हैं, तो ख़ुद से अचानक बंद न करें। यह ख़तरनाक हो सकता है। पहले डॉक्टर से बात करें।"
+        ],
+        "try": [
+          "एक चीज़ लिखें जो यह आदत आपको देती है: आराम, हिम्मत, साथ, शांति। सच लिखें, इसे कोई और नहीं पढ़ेगा।",
+          "वह ज़रूरत असली है। आगे आप उसे पूरा करने का कोई और रास्ता ढूँढ सकते हैं।"
+        ],
+        "action": {
+          "title": "लिखना कि यह आदत मुझे क्या देती है",
+          "tiny": "एक चीज़ सोचना जो यह आदत मुझे देती है"
+        }
+      }
+    }
+  },
+  {
+    "id": "addiction-2",
+    "path": "addiction",
+    "order": 2,
+    "minutes": 2,
+    "version": 1,
+    "review_status": "draft",
+    "reviewed_by": null,
+    "sources": [
+      {
+        "title": "Wood & Neal (2007), A new look at habits and the habit-goal interface, Psychological Review",
+        "url": "https://doi.org/10.1037/0033-295X.114.4.843"
+      },
+      {
+        "title": "National Institute on Drug Abuse, Treatment and recovery",
+        "url": "https://nida.nih.gov/publications/drugs-brains-behavior-science-addiction/treatment-recovery"
+      }
+    ],
+    "text": {
+      "en": {
+        "title": "Know what sets it off",
+        "what": [
+          "Urges can seem to come from nowhere. If you look closely, there is often a moment just before: a place, a time, a person, a feeling.",
+          "It may be the walk home past one shop, or eleven at night with nobody around."
+        ],
+        "why": [
+          "When we repeat something in the same setting, the setting itself starts to call up the habit. Research on habits suggests that this can happen without much thought.",
+          "Common triggers are stress, boredom, loneliness, tiredness, hunger, payday, an argument, or good news. Some are outside you, some are inside.",
+          "A trigger you know is easier to plan for. You can avoid some, change others, and decide in advance what you will do about the rest."
+        ],
+        "try": [
+          "Think of the last time it happened. Write four words: where, when, with whom, feeling.",
+          "Then make one small change to the setting. Take another road, put the phone in another room, eat something before going out."
+        ],
+        "action": {
+          "title": "Write down where, when, who and feeling",
+          "tiny": "Name one thing that sets it off"
+        }
+      },
+      "hi": {
+        "title": "जानें कि यह किससे शुरू होता है",
+        "what": [
+          "लगता है तलब कहीं से भी आ जाती है। ध्यान से देखें तो अक्सर उससे ठीक पहले एक पल होता है: कोई जगह, समय, इंसान या एहसास।",
+          "शायद घर लौटते हुए वह एक दुकान, या रात के ग्यारह बजे जब पास कोई नहीं होता।"
+        ],
+        "why": [
+          "जब हम एक ही माहौल में कोई काम बार-बार करते हैं, तो वह माहौल ही आदत को बुलाने लगता है। आदतों पर शोध बताता है कि यह बिना ज़्यादा सोचे भी हो सकता है।",
+          "आम वजहें हैं तनाव, ऊब, अकेलापन, थकान, भूख, तनख़्वाह का दिन, झगड़ा, या कोई ख़ुशख़बरी। कुछ बाहर होती हैं, कुछ अंदर।",
+          "जो वजह पहचान में आ जाए, उसकी तैयारी आसान है। कुछ से बच सकते हैं, कुछ को बदल सकते हैं, और बाक़ी के लिए पहले से तय कर सकते हैं कि क्या करेंगे।"
+        ],
+        "try": [
+          "पिछली बार जब ऐसा हुआ, उसे याद करें। चार बातें लिखें: कहाँ, कब, किसके साथ, कैसा एहसास।",
+          "फिर माहौल में एक छोटा बदलाव करें। दूसरा रास्ता लें, फ़ोन दूसरे कमरे में रखें, निकलने से पहले कुछ खा लें।"
+        ],
+        "action": {
+          "title": "कहाँ, कब, कौन और एहसास लिखना",
+          "tiny": "एक चीज़ पहचानना जिससे यह शुरू होता है"
+        }
+      }
+    }
+  },
+  {
+    "id": "addiction-3",
+    "path": "addiction",
+    "order": 3,
+    "minutes": 2,
+    "version": 1,
+    "review_status": "draft",
+    "reviewed_by": null,
+    "sources": [
+      {
+        "title": "Bowen & Marlatt (2009), Surfing the urge, Psychology of Addictive Behaviors",
+        "url": "https://doi.org/10.1037/a0017127"
+      }
+    ],
+    "text": {
+      "en": {
+        "title": "Riding out an urge",
+        "what": [
+          "An urge can feel like an order. It gets stronger, and you think it will keep growing until you give in.",
+          "But urges usually behave more like waves. They rise, they reach a peak, and they fall."
+        ],
+        "why": [
+          "When we fight an urge or argue with it, it can take up even more space. Another way is to watch it with curiosity: where is it in my body, is it growing or fading?",
+          "This is sometimes called urge surfing. In one study of college students who smoked, those who learned it smoked less over the following week than those who did not, although their urges were not fewer. The urge was there, and they answered it differently.",
+          "Each wave you ride teaches you that you can."
+        ],
+        "try": [
+          "When an urge comes, set ten minutes. Notice where you feel it: chest, mouth, hands. Breathe, and describe it to yourself as it changes.",
+          "The \"I have an urge\" button in Break free does this with you. After ten minutes, decide again."
+        ],
+        "action": {
+          "title": "Ride one urge for ten minutes",
+          "tiny": "Wait one minute before deciding"
+        }
+      },
+      "hi": {
+        "title": "तलब को गुज़र जाने देना",
+        "what": [
+          "तलब हुक्म जैसी लगती है। वह तेज़ होती है, और लगता है कि जब तक मानेंगे नहीं, बढ़ती ही जाएगी।",
+          "पर तलब अक्सर लहर जैसी होती है। उठती है, ऊँचाई पर पहुँचती है, और उतर जाती है।"
+        ],
+        "why": [
+          "तलब से लड़ने या बहस करने पर वह और जगह घेर सकती है। दूसरा तरीक़ा है उसे जिज्ञासा से देखना: शरीर में कहाँ है, बढ़ रही है या घट रही है?",
+          "इसे कभी-कभी 'अर्ज सर्फ़िंग' कहते हैं। सिगरेट पीने वाले कॉलेज छात्रों के एक अध्ययन में, जिन्होंने यह सीखा, उन्होंने अगले हफ़्ते दूसरों से कम सिगरेट पी, हालाँकि उनकी तलब कम नहीं हुई थी। तलब थी, पर उनका जवाब बदल गया।",
+          "हर लहर जो गुज़र जाती है, सिखाती है कि आप यह कर सकते हैं।"
+        ],
+        "try": [
+          "तलब आए तो दस मिनट तय करें। देखें कहाँ महसूस होती है: सीना, मुँह, हाथ। साँस लें, और जैसे-जैसे वह बदले, ख़ुद को बताएँ।",
+          "'आज़ाद हों' में 'मुझे तलब हो रही है' बटन यह आपके साथ करता है। दस मिनट बाद फिर से फ़ैसला करें।"
+        ],
+        "action": {
+          "title": "एक तलब को दस मिनट गुज़रने देना",
+          "tiny": "फ़ैसले से पहले एक मिनट रुकना"
+        }
+      }
+    }
+  },
+  {
+    "id": "addiction-4",
+    "path": "addiction",
+    "order": 4,
+    "minutes": 2,
+    "version": 1,
+    "review_status": "draft",
+    "reviewed_by": null,
+    "sources": [
+      {
+        "title": "National Institute on Drug Abuse, Treatment and recovery",
+        "url": "https://nida.nih.gov/publications/drugs-brains-behavior-science-addiction/treatment-recovery"
+      },
+      {
+        "title": "Breines & Chen (2012), Self-compassion increases self-improvement motivation, Personality and Social Psychology Bulletin",
+        "url": "https://doi.org/10.1177/0146167212445599"
+      }
+    ],
+    "text": {
+      "en": {
+        "title": "A slip is not the end",
+        "what": [
+          "You were doing well, and then it happened. A cigarette, a drink, a night of scrolling or betting.",
+          "A voice says: now everything is ruined, so it does not matter any more. That voice is often more harmful than the slip."
+        ],
+        "why": [
+          "A slip is one event. Going back to the old pattern is something else. Between the two there is a choice, and you are standing in it now.",
+          "The National Institute on Drug Abuse says that relapse can be a normal part of recovery, as it is with other long-term conditions, and that it is a sign to return to treatment or adjust it.",
+          "In experiments, people who treated themselves kindly after a mistake were more motivated to do better than people who did not. Kindness is not an excuse. It keeps you in the game.",
+          "One warning: after a break from opioids or other drugs, the body no longer handles the old amount. The same dose can kill. If you have used, do not stay alone, and get medical help if you feel unwell."
+        ],
+        "try": [
+          "Write one sentence you would say to a friend who slipped. Read it to yourself.",
+          "Then ask: what happened just before? Change that one thing for tomorrow. Your earlier days still count."
+        ],
+        "action": {
+          "title": "Write to myself as I would to a friend",
+          "tiny": "Say one kind sentence to myself"
+        }
+      },
+      "hi": {
+        "title": "एक चूक अंत नहीं है",
+        "what": [
+          "सब ठीक चल रहा था, और फिर हो गया। एक सिगरेट, एक पेग, स्क्रॉल करते या दाँव लगाते बीती एक रात।",
+          "एक आवाज़ कहती है: अब सब बिगड़ गया, अब क्या फ़र्क़ पड़ता है। वह आवाज़ अक्सर चूक से ज़्यादा नुकसान करती है।"
+        ],
+        "why": [
+          "चूक एक घटना है। पुराने ढर्रे पर लौट जाना अलग बात है। दोनों के बीच एक चुनाव है, और आप अभी वहीं खड़े हैं।",
+          "अमेरिका का नेशनल इंस्टिट्यूट ऑन ड्रग एब्यूज़ कहता है कि दूसरी लंबी बीमारियों की तरह, उबरने के रास्ते में दोबारा शुरू हो जाना सामान्य हिस्सा हो सकता है, और यह इलाज पर लौटने या उसे बदलने का इशारा है।",
+          "प्रयोगों में, जिन लोगों ने ग़लती के बाद ख़ुद से नरमी बरती, उनमें बेहतर करने की इच्छा दूसरों से ज़्यादा दिखी। नरमी बहाना नहीं है। वह आपको रास्ते पर बनाए रखती है।",
+          "एक चेतावनी: ओपिओइड या दूसरे नशे से कुछ समय दूर रहने के बाद शरीर पुरानी मात्रा नहीं झेल पाता। वही मात्रा जान ले सकती है। अगर आपने नशा लिया है तो अकेले न रहें, और तबीयत बिगड़े तो डॉक्टरी मदद लें।"
+        ],
+        "try": [
+          "एक वाक्य लिखें जो आप चूक जाने वाले किसी दोस्त से कहते। उसे ख़ुद को पढ़कर सुनाएँ।",
+          "फिर पूछें: ठीक पहले क्या हुआ था? कल के लिए वही एक चीज़ बदलें। आपके पहले के दिन अब भी गिने जाते हैं।"
+        ],
+        "action": {
+          "title": "ख़ुद को वैसे लिखना जैसे किसी दोस्त को",
+          "tiny": "ख़ुद से एक नरम वाक्य कहना"
+        }
+      }
+    }
+  },
+  {
+    "id": "addiction-5",
+    "path": "addiction",
+    "order": 5,
+    "minutes": 2,
+    "version": 1,
+    "review_status": "draft",
+    "reviewed_by": null,
+    "sources": [
+      {
+        "title": "National Institute on Drug Abuse, Treatment and recovery",
+        "url": "https://nida.nih.gov/publications/drugs-brains-behavior-science-addiction/treatment-recovery"
+      },
+      {
+        "title": "NHS, Alcohol support",
+        "url": "https://www.nhs.uk/live-well/alcohol-advice/alcohol-support/"
+      },
+      {
+        "title": "NHS, Addiction: what is it?",
+        "url": "https://www.nhs.uk/live-well/addiction-support/addiction-what-is-it/"
+      }
+    ],
+    "text": {
+      "en": {
+        "title": "Asking for support",
+        "what": [
+          "Many people try to stop in secret. If nobody knows, nobody can be disappointed.",
+          "It also means that nobody can sit with you on a hard evening."
+        ],
+        "why": [
+          "Addiction can be treated, and people do recover. Treatment can include talking therapies, medicines, and support groups. A doctor can tell you what is available near you.",
+          "Medical advice matters most with alcohol, benzodiazepines, opioids and other drugs. The NHS warns that stopping alcohol suddenly can be harmful if you are dependent on it. A doctor can help you do it safely.",
+          "Telling one person changes something too. The habit is no longer a secret you guard alone."
+        ],
+        "try": [
+          "Choose one person who has been kind to you. You could write: \"I am trying to cut down on something and it is hard. You do not need to fix it. Can I message you when it gets difficult?\"",
+          "Or write down the name of a doctor or clinic, and one question to ask."
+        ],
+        "action": {
+          "title": "Tell one person, or find one clinic",
+          "tiny": "Choose the person I could tell"
+        }
+      },
+      "hi": {
+        "title": "सहारा माँगना",
+        "what": [
+          "कई लोग चुपचाप छोड़ने की कोशिश करते हैं। किसी को पता नहीं होगा, तो कोई निराश भी नहीं होगा।",
+          "पर इसका मतलब यह भी है कि मुश्किल शाम में कोई साथ नहीं बैठ सकता।"
+        ],
+        "why": [
+          "लत का इलाज हो सकता है, और लोग इससे उबरते हैं। इलाज में बातचीत वाली थेरेपी, दवाएँ और सहायता समूह हो सकते हैं। डॉक्टर बता सकते हैं कि आपके पास क्या उपलब्ध है।",
+          "शराब, बेंज़ोडायज़ेपीन, ओपिओइड और दूसरे नशों में डॉक्टर की सलाह सबसे ज़रूरी है। NHS चेतावनी देता है कि अगर शरीर शराब पर निर्भर हो, तो अचानक बंद करना नुकसान कर सकता है। डॉक्टर इसे सुरक्षित तरीक़े से करने में मदद कर सकते हैं।",
+          "एक इंसान को बताने से भी कुछ बदलता है। अब यह आदत ऐसा राज़ नहीं रहती जिसे आप अकेले ढो रहे हों।"
+        ],
+        "try": [
+          "एक ऐसा इंसान चुनें जो आपके साथ नरम रहा हो। आप लिख सकते हैं: 'मैं एक चीज़ कम करने की कोशिश कर रहा/रही हूँ और यह मुश्किल है। तुम्हें कुछ ठीक नहीं करना। मुश्किल हो तो क्या मैं तुम्हें मैसेज कर सकता/सकती हूँ?'",
+          "या किसी डॉक्टर या क्लिनिक का नाम और पूछने के लिए एक सवाल लिख लें।"
+        ],
+        "action": {
+          "title": "एक इंसान को बताना, या एक क्लिनिक ढूँढना",
+          "tiny": "सोचना कि मैं किसे बता सकता/सकती हूँ"
+        }
+      }
+    }
+  }
+]

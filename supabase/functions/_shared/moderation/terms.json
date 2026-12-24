@@ -1,0 +1,25 @@
+{
+  "note": "Starting list only. The live list is the blocked_terms table, which moderators can edit without an app update. Needs review by fluent speakers.",
+  "en": {
+    "abuse:block": ["fuck", "fuk", "motherfucker", "bitch", "bastard", "asshole", "arsehole", "dickhead", "cunt", "whore", "slut", "prick", "twat", "wanker", "shithead", "retard", "moron", "kill yourself", "kill your self", "kys", "go die", "go and die", "you should die", "hope you die", "drink bleach", "nobody loves you", "nobody would miss you", "you are worthless", "youre worthless", "you are pathetic", "youre pathetic", "you are disgusting", "shut up you", "you piece of shit", "you stupid", "you idiot", "you loser", "waste of space"],
+    "slur:block": ["faggot", "fag", "nigger", "nigga", "tranny", "paki", "chink", "kike", "spic", "dyke"],
+    "sexual:block": ["send porn", "watch porn with me", "blowjob", "handjob", "dick pic", "nudes", "send nudes", "send pics", "sext", "sexting", "horny", "boobs", "tits", "pussy", "cock", "cum", "sex chat", "want sex", "have sex with me", "sleep with me", "are you a virgin", "what are you wearing", "hook up with me"],
+    "threat:block": ["i will kill you", "ill kill you", "im going to kill you", "gonna kill you", "i will find you", "ill find you", "i will hurt you", "ill hurt you", "i know where you live", "i will rape", "ill rape", "beat you up", "you will regret this"],
+    "drugs:hold": ["sell weed", "buy weed", "selling weed", "score weed", "need a dealer", "know a dealer", "where can i get weed", "where can i buy", "where to buy pills", "sell pills", "selling pills", "buy mdma", "buy cocaine", "without a prescription", "without prescription"],
+    "self_harm_encouragement:hold": ["how to purge", "purge after", "purging tips", "thinspo", "pro ana", "proana", "pro mia", "stop eating completely", "best way to die", "painless way", "how to cut", "cutting helps", "you should cut", "just do it no one will miss", "lethal dose", "how many pills"]
+  },
+  "hinglish": {
+    "abuse:block": ["chutiya", "chutiye", "chutia", "chootiya", "madarchod", "maderchod", "madarchood", "mc", "bhenchod", "behenchod", "benchod", "bhosdike", "bhosadike", "bhosdi", "bsdk", "gandu", "gaandu", "gaand", "lund", "lauda", "lavda", "loda", "lode", "randi", "raandi", "harami", "haramkhor", "haramzada", "haramzade", "kutta kamina", "kamina", "kamine", "kutiya", "saala kutta", "saale kutte", "tatti", "jhatu", "jhaatu", "chakka", "hijda", "mar ja", "marja", "mar jao", "jaake mar", "ja ke mar", "ja mar", "doob mar", "tu bekar hai", "tu nikamma hai", "gadha", "ullu ka pattha", "ullu ke patthe", "teri maa", "teri maa ki", "teri behen", "teri aukat"],
+    "sexual:block": ["chudai", "chodna", "chod", "chodu", "chudwa", "choot", "chut", "sexy photo", "nangi photo", "nangi", "nanga photo", "nude bhejo", "pic bhejo", "photo bhejo", "sex karogi", "sex karoge", "sex karna", "raat ko milte"],
+    "threat:block": ["maar dunga", "mar dunga", "maar dungi", "maar dalunga", "mar dalunga", "jaan se maar", "jan se mar", "tujhe dekh lunga", "tujhe dekh lungi", "dekh lunga tujhe", "haath pair tod", "tang tod dunga", "ghar se utha", "utha lunga", "tera rape"],
+    "drugs:hold": ["maal chahiye", "ganja chahiye", "ganja milega", "ganja kaha", "charas chahiye", "charas milega", "weed milega", "weed chahiye", "maal milega", "goli milegi", "bina parchi"],
+    "self_harm_encouragement:hold": ["khana chhod do", "khana band kar do", "ulti kar do khane ke baad", "nas kaat", "kitni goli"]
+  },
+  "hi": {
+    "abuse:block": ["चूतिया", "चूतिये", "चुतिया", "चुतिये", "मादरचोद", "बहनचोद", "भेनचोद", "भोसड़ी", "भोसड़ीके", "भोसडीके", "गांडू", "गांड", "लंड", "लौड़ा", "लौड़े", "रंडी", "हरामी", "हरामखोर", "हरामजादा", "हरामज़ादे", "कमीना", "कमीने", "कुतिया", "साला कुत्ता", "साले कुत्ते", "छक्का", "हिजड़ा", "मर जा", "मर जाओ", "जाकर मर", "जा मर", "डूब मर", "तू बेकार है", "तू निकम्मा है", "तू निकम्मी है", "गधा", "गधे", "उल्लू का पट्ठा", "तेरी मां", "तेरी बहन", "तेरी औकात"],
+    "sexual:block": ["चुदाई", "चोद", "चोदना", "चूत", "नंगी फोटो", "नंगी तस्वीर", "फोटो भेजो", "सेक्स करोगी", "सेक्स करोगे", "सेक्स चैट"],
+    "threat:block": ["मार दूंगा", "मार दूंगी", "मार डालूंगा", "जान से मार", "तुझे देख लूंगा", "हाथ पैर तोड़", "टांग तोड़ दूंगा", "उठा लूंगा"],
+    "drugs:hold": ["गांजा चाहिए", "गांजा मिलेगा", "चरस चाहिए", "चरस मिलेगी", "माल चाहिए", "माल मिलेगा", "बिना पर्ची"],
+    "self_harm_encouragement:hold": ["खाना छोड़ दो", "खाना बंद कर दो", "नस काट", "कितनी गोली", "कितनी गोलियां"]
+  }
+}

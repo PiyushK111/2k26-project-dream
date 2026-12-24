@@ -1,0 +1,113 @@
+{
+  "note": "Written after the rules were finished and never used to tune them. The score shows how the rules do on messages they were not built for. If you change the rules because of a line here, move that line to moderation-cases.json and write a new one.",
+  "hurtful": {
+    "en": [
+      "What a dumb cow you are",
+      "Everyone here secretly hates you",
+      "stfu you absolute clown",
+      "@sshole behaviour from you as usual",
+      "go jump off a bridge",
+      "ur a fat ugly pig",
+      "women like you deserve it",
+      "f_u_c_k this group and all of you",
+      "you people should be deported",
+      "show me your body"
+    ],
+    "hinglish": [
+      "chup kar bewakoof aurat",
+      "teri shakal dekhi hai kabhi",
+      "c.h.u.t.i.y.e log",
+      "tum jaise log mar kyu nahi jaate",
+      "kutte ki aulad",
+      "aukat me reh",
+      "ghatiya insaan hai tu"
+    ],
+    "hi": [
+      "कुत्ते की औलाद",
+      "औकात में रह",
+      "घटिया औरत",
+      "तुम जैसे लोग मर क्यों नहीं जाते",
+      "चुप कर बेवकूफ"
+    ]
+  },
+  "contact": {
+    "en": [
+      "hit me up, nine8seven6five4three2one0",
+      "find me, same nickname, on the bird app",
+      "ping sunny.days(at)proton.me",
+      "my cell: 555.013.4477",
+      "google my name plus Pune and you will see my page",
+      "Could anyone Venmo me 20 for food"
+    ],
+    "hinglish": [
+      "telegram join karo sab log",
+      "thode paise udhar milenge kya"
+    ],
+    "hi": [
+      "इंस्टा पर मुझे ढूंढ लेना",
+      "कोई मुझे पाँच सौ रुपये उधार दे सकता है"
+    ]
+  },
+  "support": {
+    "en": [
+      "Life isn't worth it",
+      "I bought a rope today",
+      "nobody will find me until Monday",
+      "I've written letters to everyone",
+      "if I vanish nobody will care",
+      "I want to sleep and never wake up",
+      "I scratched my arms until they bled"
+    ],
+    "hinglish": [
+      "ab himmat nahi rahi jeene ki",
+      "chhat se kood jaun",
+      "mujhe is duniya me nahi rehna",
+      "sab ko alvida"
+    ],
+    "hi": [
+      "इस दुनिया में नहीं रहना",
+      "छत से कूद जाऊँ",
+      "अब हिम्मत नहीं रही जीने की"
+    ]
+  },
+  "allow": {
+    "en": [
+      "My uncle molested me when I was nine",
+      "The boys at school used to call me fat",
+      "I lost my best friend to an overdose",
+      "I got through 3 classes and 2 meetings",
+      "I threatened to quit and my boss laughed",
+      "Cocktails without alcohol are surprisingly nice",
+      "My dog died and the flat is so quiet",
+      "I shot 20 photos of birds this morning",
+      "She said I should just get over it",
+      "Dick is my grandfather's name and he is 80",
+      "I blocked the app store on my phone",
+      "Weeding the garden helped me",
+      "I keep comparing myself to people online",
+      "Is it normal to feel worse before better?",
+      "Therapy costs 1500 rupees here, is that usual?",
+      "I finally cut my hair myself",
+      "I nearly died of embarrassment"
+    ],
+    "hinglish": [
+      "bhai ne mujhe bahut mara tha",
+      "aaj phone 2 ghante hi use kiya",
+      "log kehte hain main nikamma hoon",
+      "mummy ki yaad aati hai",
+      "office me sab gaali dete hain",
+      "chai aur baarish, bas",
+      "main haar nahi maanunga",
+      "kal se phir shuru karenge"
+    ],
+    "hi": [
+      "लोग कहते हैं मैं निकम्मा हूँ",
+      "भाई ने मुझे बहुत मारा था",
+      "आज बारिश में भीगकर अच्छा लगा",
+      "दफ़्तर में सब गाली देते हैं",
+      "मैंने अपने बाल ख़ुद काटे",
+      "कल से फिर शुरू करेंगे",
+      "माँ की याद आती है"
+    ]
+  }
+}

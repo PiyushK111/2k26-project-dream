@@ -1,0 +1,22 @@
+# The lowest mood asks one question and puts Help one tap away, in Hindi too.
+# Runs after first-run.yml.
+appId: com.uday.app
+---
+- launchApp
+- tapOn:
+    id: 'more-link'
+- scrollUntilVisible:
+    element:
+      id: 'more-settings'
+- tapOn:
+    id: 'more-settings'
+- tapOn: 'हिन्दी'
+- back
+- back
+- tapOn: 'बहुत ख़राब'
+- assertVisible:
+    id: 'safety-check'
+- tapOn:
+    id: 'safe-need-help'
+- assertVisible:
+    id: 'call-.*'
